@@ -5,8 +5,12 @@
 
 ## 你的任务
 
-为逻辑日 `<日期>` 生成 `docs/data/daily/<日期>.json`，并更新 `docs/data/index.json`。
+为逻辑日 `<日期>` 生成 `docs/data/daily/<日期>.json`。
 JSON 必须符合 `schema/daily.schema.json`。
+
+- `issue`（第几期）= `docs/data/daily/` 里**不带** `"sample": true` 的、日期早于今天的日报数 + 1。
+- 不要写 `sample` 字段（那是示例数据专用的）。
+- 示例数据（`sample: true`）不算「最近 7 天的日报」，去重时忽略它们。
 
 ## 开工前先读
 
@@ -48,6 +52,6 @@ JSON 必须符合 `schema/daily.schema.json`。
 
 1. 写入 `docs/data/daily/<日期>.json`（UTF-8，2 空格缩进）。
 2. 用 `python3` 读一遍，确认能解析、必填字段齐全；若装了 `jsonschema`，再按 schema 校验一次。
-3. 更新 `docs/data/index.json`：`{"latest": "<日期>", "dates": [...倒序...]}`。
+3. **不用**改 `docs/data/index.json`：`run_daily.sh` 校验通过后会自动重建它。
 4. 如果 `state/reading.yaml` 有变化（精读推进了一天、换了新论文），写回去。
 5. 最后用三行汇报：生成了什么、哪些模块降级了及原因、有没有需要用户手动处理的事。
