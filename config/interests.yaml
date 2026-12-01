@@ -6,7 +6,7 @@ directions:
   - id: world-model
     name: World Model
     priority: core          # core = 核心方向；secondary = 次要方向
-    level: TODO
+    level: 了解一些
     keywords: [world model, latent dynamics, video prediction, model-based RL, JEPA, generative simulator]
     arxiv: [cs.LG, cs.AI, cs.CV, cs.RO]
     anchors:
@@ -18,7 +18,7 @@ directions:
   - id: deep-learning
     name: 深度学习
     priority: core
-    level: TODO
+    level: 了解一些
     keywords: [architecture, optimization, representation learning, diffusion, scaling]
     arxiv: [cs.LG, stat.ML, cs.CV]
     anchors:
@@ -29,7 +29,7 @@ directions:
   - id: llm
     name: LLM
     priority: core
-    level: TODO
+    level: 了解一些
     keywords: [large language model, reasoning, post-training, RLHF, agents, interpretability]
     arxiv: [cs.CL, cs.LG, cs.AI]
     anchors:
@@ -40,7 +40,7 @@ directions:
   - id: pose
     name: 姿态识别
     priority: secondary
-    level: TODO
+    level: 了解一些
     keywords: [human pose estimation, 3D pose, hand pose, SMPL, motion capture]
     arxiv: [cs.CV]
     anchors:
@@ -51,7 +51,7 @@ directions:
   - id: embodied
     name: 具身智能 / 机器人
     priority: secondary
-    level: TODO
+    level: 了解一些
     keywords: [embodied AI, robot learning, vision-language-action, manipulation, sim-to-real]
     arxiv: [cs.RO, cs.AI, cs.LG]
     anchors:
@@ -62,7 +62,7 @@ directions:
   - id: ml
     name: 机器学习基础
     priority: secondary
-    level: TODO
+    level: 了解一些
     keywords: [statistical learning, generalization, probabilistic models, optimization theory]
     arxiv: [cs.LG, stat.ML]
     anchors: []   # 留空：由 Claude 按你的水平挑选
