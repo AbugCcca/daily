@@ -1,5 +1,7 @@
 # Fengyue Daily · 风月日报
 
+**网址：<https://abugccca.github.io/daily/>**（GitHub Pages，从 `main` 分支的 `/docs` 目录发布）
+
 每天早上自动生成一份日报（周一加一份周报），三端阅读：
 
 | 端 | 怎么看 | 来自 |
