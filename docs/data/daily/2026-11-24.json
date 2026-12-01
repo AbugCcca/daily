@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-24",
+  "issue": 1,
+  "sample": true,
+  "generated_at": "2026-11-24T07:30:00+08:00",
+
+  "fx": { "status": "unavailable", "reason": "Frankfurter API 请求超时（示例：用来测试降级显示）" },
+
+  "tasks": {
+    "note": "（示例）tasks.yaml 已经 3 天没更新，有变化记得改一下 updated。",
+    "items": [
+      {
+        "id": "m0", "name": "技术验证", "project": "App 项目", "status": "进行中",
+        "line": "存储方案验证刚开始",
+        "now": "存储方案验证",
+        "done": "两个技术验证都有结论",
+        "next": "把结论记进项目决策文档"
+      },
+      {
+        "id": "report", "name": "日报 / 周报网页", "project": "Fengyue Daily", "status": "排队",
+        "line": "设计稿已出，等开工",
+        "now": "",
+        "done": "GitHub Pages 上能打开当天日报",
+        "next": "按 CLAUDE.md 从阶段 1 开始"
+      }
+    ]
+  },
+
+  "frontier": { "status": "unavailable", "reason": "搜索结果都超过 14 天，宁缺毋滥（示例）" },
+
+  "talks": {
+    "items": [
+      {
+        "title": "Berkeley CS 285 · Deep Reinforcement Learning",
+        "kind": "公开课", "length": "整学期",
+        "desc": "Sergey Levine 主讲的深度强化学习课。",
+        "why": "World Model 方向绕不开 model-based RL。",
+        "url": "https://rail.eecs.berkeley.edu/deeprlcourse/"
+      }
+    ]
+  },
+
+  "gaps": {
+    "items": [
+      {
+        "title": "马尔可夫决策过程（MDP）", "for": "World Model · 强化学习",
+        "when": "现在",
+        "why": "读任何 RL 论文之前都要先熟悉状态、动作、奖励、折扣这套语言。",
+        "how": "看 CS 285 第 1–2 讲。",
+        "url": "https://rail.eecs.berkeley.edu/deeprlcourse/"
+      }
+    ]
+  },
+
+  "cheer": {
+    "headline": "第一期日报。从今天开始，每天早上都有人替你把世界整理好。",
+    "body": "（示例）这一期有两个模块没拿到数据，这正是设计里「降级而不是编造」的样子。",
+    "tip": {
+      "title": "今日一招：先填 interests.yaml 的 level",
+      "steps": [
+        "给每个研究方向填上「入门 / 了解一些 / 熟悉」。",
+        "日报会据此决定推奠基论文还是前沿工作。"
+      ]
+    }
+  },
+
+  "keywords": {
+    "summary": "第一期，先把骨架搭起来",
+    "items": [
+      { "tag": "第一期", "weight": 3, "meaning": "日报正式开始" },
+      { "tag": "降级显示", "weight": 2, "meaning": "两个模块今天没拿到数据" },
+      { "tag": "MDP", "weight": 1, "meaning": "强化学习的基本语言" }
+    ]
+  },
+
+  "papers": {
+    "deep": {
+      "id": "doi:10.1038/nature14236",
+      "title": "Human-level control through deep reinforcement learning",
+      "authors": "Volodymyr Mnih, Koray Kavukcuoglu, David Silver et al.",
+      "year": 2015,
+      "venue": "Nature",
+      "direction": "深度学习",
+      "day": 1,
+      "total_days": 1,
+      "today_plan": "按顺序读完，写 200 字总结。",
+      "why": "（示例）DQN 是深度强化学习的起点，用来测试「非开放获取」时的按钮。",
+      "last_silk": null,
+      "questions": [],
+      "pdf_url": null,
+      "abs_url": "https://doi.org/10.1038/nature14236",
+      "open_access": false
+    },
+    "skim": []
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "date": "2026-11-25",
+  "issue": 2,
+  "sample": true,
+  "generated_at": "2026-11-25T07:30:00+08:00",
+
+  "fx": {
+    "pair": "USD/CNY",
+    "latest": {
+      "spot": 6.6681,
+      "fix": 6.7108,
+      "change_7d": -0.0007,
+      "date": "2026-11-24",
+      "source": "Frankfurter API（示例数据）"
+    },
+    "series": [
+      { "date": "2026-10-27", "spot": 6.7012, "fix": 6.7098 },
+      { "date": "2026-10-28", "spot": 6.6985, "fix": 6.7101 },
+      { "date": "2026-10-29", "spot": 6.6950, "fix": 6.7095 },
+      { "date": "2026-10-30", "spot": 6.6971, "fix": null },
+      { "date": "2026-11-02", "spot": 6.6930, "fix": 6.7090 },
+      { "date": "2026-11-03", "spot": 6.6902, "fix": 6.7088 },
+      { "date": "2026-11-04", "spot": 6.6885, "fix": 6.7092 },
+      { "date": "2026-11-05", "spot": 6.6861, "fix": 6.7101 },
+      { "date": "2026-11-06", "spot": 6.6840, "fix": 6.7105 },
+      { "date": "2026-11-09", "spot": 6.6812, "fix": 6.7110 },
+      { "date": "2026-11-10", "spot": 6.6795, "fix": 6.7112 },
+      { "date": "2026-11-11", "spot": 6.6770, "fix": 6.7109 },
+      { "date": "2026-11-12", "spot": 6.6748, "fix": 6.7115 },
+      { "date": "2026-11-13", "spot": 6.6730, "fix": 6.7116 },
+      { "date": "2026-11-16", "spot": 6.6702, "fix": 6.7114 },
+      { "date": "2026-11-17", "spot": 6.6688, "fix": 6.7118 },
+      { "date": "2026-11-18", "spot": 6.6705, "fix": 6.7120 },
+      { "date": "2026-11-19", "spot": 6.6721, "fix": 6.7117 },
+      { "date": "2026-11-20", "spot": 6.6698, "fix": 6.7113 },
+      { "date": "2026-11-23", "spot": 6.6676, "fix": 6.7110 },
+      { "date": "2026-11-24", "spot": 6.6681, "fix": 6.7108 }
+    ],
+    "summary": "结汇季托底，人民币偏强；中间价偏弱在踩刹车",
+    "analysis": "（示例）这一个月即期从 6.70 慢慢走到 6.67 附近，年末出口商集中结汇在托着人民币。央行中间价却一直定在 6.71 上下，比即期弱了约 400 个基点，像是在给升值速度踩刹车。接下来要看 12 月美联储议息前后美元指数的方向。",
+    "for_you": "（示例）如果你有美元收入，同样的美元这个月能换到的人民币略少了一点；有美元支出则相反。这只是信息整理，不构成换汇建议。",
+    "drivers": [
+      { "direction": "down", "title": "年末结汇", "detail": "出口商年底集中把美元换回人民币，季节性地托住人民币，通常延续到 12 月和 1 月。", "source_url": "https://www.frankfurter.app" },
+      { "direction": "up", "title": "中间价信号", "detail": "中间价持续比市场预期偏弱，说明央行不希望升值太快。", "source_url": "https://www.frankfurter.app" },
+      { "direction": "up", "title": "美联储议息", "detail": "市场在押注 12 月的利率决定，美元指数近期偏强。", "source_url": "https://www.frankfurter.app" }
+    ],
+    "forecasts": [
+      { "org": "机构 A（示例）", "target": "6.65–6.70", "horizon": "近期区间", "published": "2026-11-18", "source_url": "https://www.frankfurter.app" },
+      { "org": "机构 B（示例）", "target": "6.62", "horizon": "2026 年末", "published": "2026-11-10", "source_url": "https://www.frankfurter.app" },
+      { "org": "机构 C（示例）", "target": "6.70", "horizon": "2026 年末", "published": "2026-11-05", "source_url": "https://www.frankfurter.app" }
+    ]
+  },
+
+  "tasks": {
+    "note": null,
+    "items": [
+      {
+        "id": "m0", "name": "技术验证", "project": "App 项目", "status": "进行中",
+        "line": "先跑通存储方案验证",
+        "now": "存储方案验证：本地数据库能被主程序和小组件共同读取",
+        "done": "空项目能运行、测试能通过，两个技术验证都有结论",
+        "next": "把结论记进项目决策文档",
+        "changed": false
+      },
+      {
+        "id": "report", "name": "日报 / 周报网页", "project": "Fengyue Daily", "status": "进行中",
+        "line": "今天做出网页初版",
+        "now": "写好 prompt 脚本；用 Claude Code 做出最基本的网页端",
+        "done": "GitHub Pages 上能打开当天日报，8 个模块都能点开",
+        "next": "跑通 run_daily.sh，再做周报和 Kindle 版",
+        "changed": true
+      },
+      {
+        "id": "m1", "name": "数据层", "project": "App 项目", "status": "排队",
+        "line": "等技术验证定下存储方案",
+        "now": "",
+        "done": "数据层有完整测试",
+        "next": "等技术验证的结论",
+        "changed": false
+      },
+      {
+        "id": "q1", "name": "分类体系讨论", "project": "App 项目", "status": "待讨论",
+        "line": "积累使用数据后再定",
+        "now": "",
+        "done": "结论写进项目文档",
+        "next": "积累使用数据后再定",
+        "changed": false
+      }
+    ]
+  },
+
+  "frontier": {
+    "items": [
+      {
+        "title": "（示例）生成式世界模型开始被用来训练机器人策略",
+        "source": "示例来源", "date": "2026-11-22", "direction": "World Model",
+        "gist": "几家实验室把视频生成模型当作可交互的模拟器，在里面训练策略，再迁移到真实机器人上。",
+        "why": "World Model 和具身智能两个方向在这里交汇，正好可以对照你正在精读的 DreamerV3。",
+        "url": "https://huggingface.co/papers"
+      },
+      {
+        "title": "（示例）推理模型的后训练方法汇总",
+        "source": "示例来源", "date": "2026-11-20", "direction": "LLM",
+        "gist": "一篇综述把近一年 RL 后训练的做法按奖励来源、数据规模和评测方式分了类。",
+        "why": "LLM 是核心方向之一，这份综述能帮你快速建立 post-training 的地图。",
+        "url": "https://arxiv.org/list/cs.CL/recent"
+      },
+      {
+        "title": "（示例）开源 VLA 模型在新基准上的表现",
+        "source": "示例来源", "date": "2026-11-18", "direction": "具身智能",
+        "gist": "新基准测试了多个开源 vision-language-action 模型在长程操作任务上的泛化能力。",
+        "why": "跳读里有 OpenVLA，这条能告诉你它现在大致处在什么水平。",
+        "url": "https://arxiv.org/list/cs.RO/recent"
+      }
+    ]
+  },
+
+  "talks": {
+    "items": [
+      {
+        "title": "MIT 6.S191 · Introduction to Deep Learning",
+        "kind": "公开课", "length": "每讲约 1 小时",
+        "desc": "MIT 的入门深度学习课，讲义和录像公开，覆盖 CNN、序列模型、生成模型和强化学习。",
+        "why": "深度学习是核心方向；用它把基础串一遍，再读论文会快很多。",
+        "url": "https://introtodeeplearning.com"
+      },
+      {
+        "title": "Berkeley CS 285 · Deep Reinforcement Learning",
+        "kind": "公开课", "length": "整学期",
+        "desc": "Sergey Levine 主讲，其中 model-based RL 几讲直接对应 World Model 方向。",
+        "why": "精读 DreamerV3 时，model-based RL 那几讲是最好的背景知识。",
+        "url": "https://rail.eecs.berkeley.edu/deeprlcourse/"
+      },
+      {
+        "title": "Dwarkesh Podcast",
+        "kind": "播客", "length": "通勤",
+        "desc": "长访谈播客，常请 AI 研究者聊 scaling、推理和 agent。",
+        "why": "适合通勤时听，帮你了解 LLM 方向的一线研究者在想什么。",
+        "url": "https://www.dwarkesh.com"
+      }
+    ]
+  },
+
+  "gaps": {
+    "items": [
+      {
+        "title": "变分推断与 ELBO", "for": "World Model · DreamerV3",
+        "when": "现在",
+        "why": "DreamerV3 的世界模型用 ELBO 训练，不懂 KL 项就看不懂 KL balancing。",
+        "how": "先推一遍 VAE 的 ELBO，再回到 DreamerV3 第 3 节对照公式。",
+        "url": "https://arxiv.org/abs/1312.6114"
+      },
+      {
+        "title": "Actor-Critic 与 λ-return", "for": "World Model · 强化学习",
+        "when": "现在",
+        "why": "DreamerV3 在想象出的轨迹上训练 actor-critic，λ-return 是核心。",
+        "how": "看 CS 285 的 actor-critic 一讲，手算一个 3 步的 λ-return。",
+        "url": "https://rail.eecs.berkeley.edu/deeprlcourse/"
+      },
+      {
+        "title": "Transformer 的注意力机制", "for": "LLM · 深度学习",
+        "when": "下个月",
+        "why": "LLM、ViTPose、VLA 都建在它上面。",
+        "how": "读 Attention Is All You Need，手写一个单头注意力。",
+        "url": "https://arxiv.org/abs/1706.03762"
+      },
+      {
+        "title": "SMPL 人体参数模型", "for": "姿态识别",
+        "when": "以后",
+        "why": "3D 姿态估计几乎都输出 SMPL 参数。",
+        "how": "等姿态方向排到精读时，再从 SMPL 原论文开始。",
+        "url": null
+      }
+    ]
+  },
+
+  "cheer": {
+    "headline": "从一个想法到一份每天会自己长出来的日报，你只用了一周。",
+    "body": "（示例）上周它还只是一张设计画布，今天已经有了数据结构、prompt 和第一个能打开的网页。慢一点没关系，每天能读完一份，就是在复利。",
+    "tip": {
+      "title": "今日一招：读论文时给自己留一根「丝」",
+      "steps": [
+        "今天读到哪里停下，就在 reading.yaml 的 silk 里写一句「下次从哪开始」。",
+        "越具体越好，例如「从 3.2 节 Figure 4 开始，先弄懂 KL balancing」。",
+        "明天日报会把这句话放在论文卡最上面。"
+      ]
+    }
+  },
+
+  "keywords": {
+    "summary": "世界模型在想象里学，网页在今天成形",
+    "items": [
+      { "tag": "World Model", "weight": 3, "meaning": "精读 DreamerV3 第 2 天，读方法部分" },
+      { "tag": "日报网页", "weight": 3, "meaning": "阶段 1：静态页面 + 示例数据" },
+      { "tag": "ELBO", "weight": 2, "meaning": "看懂 DreamerV3 世界模型训练的前置知识" },
+      { "tag": "技术验证", "weight": 2, "meaning": "App 项目存储方案的验证" },
+      { "tag": "VLA", "weight": 1, "meaning": "跳读里出现的 vision-language-action 模型" },
+      { "tag": "人民币偏强", "weight": 1, "meaning": "年末结汇季的季节性走势" }
+    ]
+  },
+
+  "papers": {
+    "deep": {
+      "id": "arxiv:2301.04104",
+      "title": "Mastering Diverse Domains through World Models",
+      "authors": "Danijar Hafner, Jurgis Pasukonis, Jimmy Ba et al.",
+      "year": 2023,
+      "venue": "arXiv（DreamerV3）",
+      "direction": "World Model",
+      "day": 2,
+      "total_days": 3,
+      "today_plan": "读方法部分（第 2–3 节），画出世界模型、actor、critic 之间的数据流。",
+      "why": "World Model 方向的奠基论文之一：一套超参数跑通 150 多个任务，是理解「在想象中学习」最好的起点。",
+      "last_silk": "从 3.2 节 Figure 4 开始，先弄懂 KL balancing 为什么要两个方向各算一次。",
+      "questions": [
+        "symlog 变换解决的到底是什么问题？",
+        "为什么 critic 用离散回归而不是直接回归数值？",
+        "RSSM 里确定性状态和随机状态各负责什么？"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2301.04104",
+      "abs_url": "https://arxiv.org/abs/2301.04104",
+      "open_access": true
+    },
+    "skim": [
+      {
+        "title": "Genie: Generative Interactive Environments",
+        "authors": "Jake Bruce, Michael Dennis, Ashley Edwards et al.",
+        "date": "2024-02-23", "direction": "World Model",
+        "takeaway": "只用无标注视频就能学出可操控的世界模型",
+        "why": "和 DreamerV3 对照：一个从奖励学，一个从视频学",
+        "pdf_url": "https://arxiv.org/pdf/2402.15391",
+        "abs_url": "https://arxiv.org/abs/2402.15391"
+      },
+      {
+        "title": "Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture",
+        "authors": "Mahmoud Assran, Quentin Duval, Ishan Misra et al.",
+        "date": "2023-01-19", "direction": "深度学习",
+        "takeaway": "在表征空间做预测，比在像素空间重建更省也更好",
+        "why": "JEPA 是另一条通往世界模型的路",
+        "pdf_url": "https://arxiv.org/pdf/2301.08243",
+        "abs_url": "https://arxiv.org/abs/2301.08243"
+      },
+      {
+        "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+        "authors": "Moo Jin Kim, Karl Pertsch, Siddharth Karamcheti et al.",
+        "date": "2024-06-13", "direction": "具身智能",
+        "takeaway": "7B 开源 VLA 在多项操作任务上追平更大的闭源模型",
+        "why": "具身方向的入门基线，前沿动态里也提到了它",
+        "pdf_url": "https://arxiv.org/pdf/2406.09246",
+        "abs_url": "https://arxiv.org/abs/2406.09246"
+      },
+      {
+        "title": "ViTPose: Simple Vision Transformer Baselines for Human Pose Estimation",
+        "authors": "Yufei Xu, Jing Zhang, Qiming Zhang et al.",
+        "date": "2022-04-26", "direction": "姿态识别",
+        "takeaway": "朴素 ViT 不加花样也能做到姿态估计 SOTA",
+        "why": "姿态方向的现代基线，结构简单好读",
+        "pdf_url": "https://arxiv.org/pdf/2204.12484",
+        "abs_url": "https://arxiv.org/abs/2204.12484"
+      }
+    ]
+  }
+}
