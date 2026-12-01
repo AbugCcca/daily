@@ -1,0 +1,40 @@
+# 任务状态：你手动维护，日报只读不猜。
+# 改完记得更新 updated；3 天没更新，日报会温和地提醒一句。
+# status 可选：进行中 / 排队 / 待讨论 / 完成
+# 下面是预填的示例，请改成你真实的进度。
+# 仓库是公开的：任务名和描述请写得泛化一些，不写具体技术细节。
+
+updated: 2026-11-25
+
+tasks:
+  - id: m0
+    name: 技术验证
+    project: App 项目
+    status: 进行中
+    now: "存储方案验证：本地数据库能被主程序和小组件共同读取"
+    done: "空项目能运行、测试能通过，两个技术验证都有结论"
+    next: "把结论记进项目决策文档"
+
+  - id: report
+    name: 日报 / 周报网页
+    project: Fengyue Daily
+    status: 进行中
+    now: "写好 prompt 脚本；用 Claude Code 做出最基本的网页端"
+    done: "GitHub Pages 上能打开当天日报，8 个模块都能点开"
+    next: "跑通 run_daily.sh，再做周报和 Kindle 版"
+
+  - id: m1
+    name: 数据层
+    project: App 项目
+    status: 排队
+    now: ""
+    done: "数据层有完整测试"
+    next: "等技术验证的结论"
+
+  - id: q1
+    name: 分类体系讨论
+    project: App 项目
+    status: 待讨论
+    now: ""
+    done: "结论写进项目文档"
+    next: "积累使用数据后再定"

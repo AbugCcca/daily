@@ -1,0 +1,13 @@
+# 系统文件
+.DS_Store
+
+# run_daily.sh 写的日志（可能有本机路径，不公开）
+logs/
+
+# Claude Code 本机设置（可能有个人权限配置）
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/

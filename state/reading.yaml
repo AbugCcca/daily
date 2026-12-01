@@ -1,0 +1,27 @@
+# 精读状态。日报每天推进 day；silk 和 notes 由你在读完后自己写。
+# silk = 「下次从哪开始」，越具体越好，例如「从 3.2 节 Figure 4 开始，先弄懂 KL balancing」。
+# 想精读某篇跳读看到的论文，把它加到 queue。
+
+current: null
+#  示例：
+#  id: arxiv:2301.04104
+#  title: "DreamerV3: Mastering Diverse Domains through World Models"
+#  direction: world-model
+#  pdf_url: https://arxiv.org/pdf/2301.04104
+#  started: 2026-11-26
+#  day: 1
+#  total_days: 3
+#  last_shown: 2026-11-26
+#  silk: ""
+#  questions: []
+
+queue: []
+#  - title: "..."
+#    pdf_url: https://arxiv.org/pdf/xxxx.xxxxx
+#    added: 2026-11-26
+
+done: []
+#  - title: "..."
+#    direction: world-model
+#    finished: 2026-11-28
+#    summary: "你自己写的 200 字总结"

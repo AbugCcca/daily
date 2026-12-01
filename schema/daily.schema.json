@@ -1,0 +1,169 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Fengyue Daily",
+  "description": "一份日报的数据。网页大屏、手机网页、Kindle PDF 都从它渲染。任何模块都可以降级为 {status: unavailable, reason}。",
+  "type": "object",
+  "required": ["date", "issue", "generated_at", "fx", "tasks", "frontier", "talks", "gaps", "cheer", "keywords", "papers"],
+  "$defs": {
+    "url": { "type": ["string", "null"], "pattern": "^https?://" },
+    "unavailable": {
+      "type": "object",
+      "required": ["status", "reason"],
+      "properties": { "status": { "const": "unavailable" }, "reason": { "type": "string" } }
+    }
+  },
+  "properties": {
+    "date": { "type": "string", "format": "date", "description": "逻辑日，凌晨 4 点前算前一天" },
+    "issue": { "type": "integer", "description": "第几期" },
+    "generated_at": { "type": "string", "format": "date-time" },
+
+    "fx": {
+      "oneOf": [
+        { "$ref": "#/$defs/unavailable" },
+        {
+          "type": "object",
+          "required": ["latest", "series", "summary", "analysis", "drivers", "forecasts"],
+          "properties": {
+            "pair": { "const": "USD/CNY" },
+            "latest": {
+              "type": "object",
+              "required": ["spot", "date", "source"],
+              "properties": {
+                "spot": { "type": "number" }, "fix": { "type": ["number", "null"] },
+                "change_7d": { "type": ["number", "null"] }, "date": { "type": "string" }, "source": { "type": "string" }
+              }
+            },
+            "series": {
+              "type": "array",
+              "items": { "type": "object", "required": ["date"], "properties": { "date": { "type": "string" }, "spot": { "type": ["number", "null"] }, "fix": { "type": ["number", "null"] } } }
+            },
+            "summary": { "type": "string", "maxLength": 40 },
+            "analysis": { "type": "string" },
+            "for_you": { "type": "string" },
+            "drivers": {
+              "type": "array",
+              "items": { "type": "object", "required": ["direction", "title", "detail", "source_url"], "properties": { "direction": { "enum": ["up", "down"] }, "title": { "type": "string" }, "detail": { "type": "string" }, "source_url": { "$ref": "#/$defs/url" } } }
+            },
+            "forecasts": {
+              "type": "array",
+              "items": { "type": "object", "required": ["org", "target", "horizon", "source_url"], "properties": { "org": { "type": "string" }, "target": { "type": "string", "description": "如 6.62 或 6.65–6.70" }, "horizon": { "type": "string" }, "published": { "type": "string" }, "source_url": { "$ref": "#/$defs/url" } } }
+            }
+          }
+        }
+      ]
+    },
+
+    "tasks": {
+      "oneOf": [
+        { "$ref": "#/$defs/unavailable" },
+        {
+          "type": "object",
+          "required": ["items"],
+          "properties": {
+            "note": { "type": ["string", "null"] },
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object", "required": ["id", "name", "status", "line"],
+                "properties": {
+                  "id": { "type": "string" }, "name": { "type": "string" }, "project": { "type": "string" },
+                  "status": { "enum": ["进行中", "排队", "待讨论", "完成"] },
+                  "line": { "type": "string", "maxLength": 40 }, "now": { "type": "string" }, "done": { "type": "string" }, "next": { "type": "string" },
+                  "changed": { "type": "boolean" }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+
+    "frontier": {
+      "oneOf": [
+        { "$ref": "#/$defs/unavailable" },
+        {
+          "type": "object", "required": ["items"],
+          "properties": {
+            "items": {
+              "type": "array", "minItems": 1, "maxItems": 5,
+              "items": { "type": "object", "required": ["title", "source", "date", "gist", "why", "url"], "properties": { "title": { "type": "string" }, "source": { "type": "string" }, "date": { "type": "string" }, "direction": { "type": "string" }, "gist": { "type": "string" }, "why": { "type": "string" }, "url": { "$ref": "#/$defs/url" } } }
+            }
+          }
+        }
+      ]
+    },
+
+    "talks": {
+      "oneOf": [
+        { "$ref": "#/$defs/unavailable" },
+        {
+          "type": "object", "required": ["items"],
+          "properties": {
+            "items": {
+              "type": "array", "minItems": 1, "maxItems": 5,
+              "items": { "type": "object", "required": ["title", "kind", "desc", "why", "url"], "properties": { "title": { "type": "string" }, "kind": { "enum": ["视频", "公开课", "演讲", "播客"] }, "length": { "type": "string" }, "desc": { "type": "string" }, "why": { "type": "string" }, "url": { "$ref": "#/$defs/url" } } }
+            }
+          }
+        }
+      ]
+    },
+
+    "gaps": {
+      "oneOf": [
+        { "$ref": "#/$defs/unavailable" },
+        {
+          "type": "object", "required": ["items"],
+          "properties": {
+            "items": {
+              "type": "array", "minItems": 1, "maxItems": 6,
+              "items": { "type": "object", "required": ["title", "when", "why", "how"], "properties": { "title": { "type": "string" }, "for": { "type": "string" }, "when": { "enum": ["现在", "下个月", "以后"] }, "why": { "type": "string" }, "how": { "type": "string" }, "url": { "$ref": "#/$defs/url" } } }
+            }
+          }
+        }
+      ]
+    },
+
+    "cheer": {
+      "type": "object", "required": ["headline", "body", "tip"],
+      "properties": {
+        "headline": { "type": "string", "maxLength": 60 },
+        "body": { "type": "string" },
+        "tip": { "type": "object", "required": ["title", "steps"], "properties": { "title": { "type": "string" }, "steps": { "type": "array", "items": { "type": "string" }, "minItems": 2, "maxItems": 4 } } }
+      }
+    },
+
+    "keywords": {
+      "type": "object", "required": ["summary", "items"],
+      "properties": {
+        "summary": { "type": "string", "maxLength": 40 },
+        "items": { "type": "array", "minItems": 3, "maxItems": 8, "items": { "type": "object", "required": ["tag", "weight"], "properties": { "tag": { "type": "string" }, "weight": { "enum": [1, 2, 3] }, "meaning": { "type": "string" } } } }
+      }
+    },
+
+    "papers": {
+      "oneOf": [
+        { "$ref": "#/$defs/unavailable" },
+        {
+          "type": "object", "required": ["deep", "skim"],
+          "properties": {
+            "deep": {
+              "type": ["object", "null"],
+              "required": ["title", "direction", "day", "total_days", "today_plan", "why", "abs_url", "open_access"],
+              "properties": {
+                "id": { "type": "string" }, "title": { "type": "string" }, "authors": { "type": "string" }, "year": { "type": "integer" }, "venue": { "type": "string" },
+                "direction": { "type": "string" }, "day": { "type": "integer", "minimum": 1 }, "total_days": { "type": "integer", "minimum": 1, "maximum": 3 },
+                "today_plan": { "type": "string" }, "why": { "type": "string" },
+                "last_silk": { "type": ["string", "null"] }, "questions": { "type": "array", "items": { "type": "string" } },
+                "pdf_url": { "$ref": "#/$defs/url" }, "abs_url": { "$ref": "#/$defs/url" }, "open_access": { "type": "boolean" }
+              }
+            },
+            "skim": {
+              "type": "array", "maxItems": 5,
+              "items": { "type": "object", "required": ["title", "direction", "takeaway", "why", "abs_url"], "properties": { "title": { "type": "string" }, "authors": { "type": "string" }, "date": { "type": "string" }, "direction": { "type": "string" }, "takeaway": { "type": "string", "maxLength": 40 }, "why": { "type": "string", "maxLength": 40 }, "pdf_url": { "$ref": "#/$defs/url" }, "abs_url": { "$ref": "#/$defs/url" } } }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

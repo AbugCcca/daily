@@ -1,0 +1,73 @@
+# 研究方向配置：论文、前沿、讲座、补课四个模块都按这里来选内容。
+# level 请你自己填：入门 / 了解一些 / 熟悉。它决定推奠基论文还是前沿工作。
+# anchors 是「入门时先读」的奠基论文，只写了名字；Claude 选用时会自己查到 arXiv 链接并核对。
+
+directions:
+  - id: world-model
+    name: World Model
+    priority: core          # core = 核心方向；secondary = 次要方向
+    level: TODO
+    keywords: [world model, latent dynamics, video prediction, model-based RL, JEPA, generative simulator]
+    arxiv: [cs.LG, cs.AI, cs.CV, cs.RO]
+    anchors:
+      - "World Models (Ha & Schmidhuber, 2018)"
+      - "DreamerV3: Mastering Diverse Domains through World Models (Hafner et al., 2023)"
+      - "I-JEPA: Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture (Assran et al., 2023)"
+      - "Genie: Generative Interactive Environments (Bruce et al., 2024)"
+
+  - id: deep-learning
+    name: 深度学习
+    priority: core
+    level: TODO
+    keywords: [architecture, optimization, representation learning, diffusion, scaling]
+    arxiv: [cs.LG, stat.ML, cs.CV]
+    anchors:
+      - "Deep Residual Learning for Image Recognition (He et al., 2015)"
+      - "Attention Is All You Need (Vaswani et al., 2017)"
+      - "Denoising Diffusion Probabilistic Models (Ho et al., 2020)"
+
+  - id: llm
+    name: LLM
+    priority: core
+    level: TODO
+    keywords: [large language model, reasoning, post-training, RLHF, agents, interpretability]
+    arxiv: [cs.CL, cs.LG, cs.AI]
+    anchors:
+      - "Scaling Laws for Neural Language Models (Kaplan et al., 2020)"
+      - "Training language models to follow instructions with human feedback (Ouyang et al., 2022)"
+      - "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., 2022)"
+
+  - id: pose
+    name: 姿态识别
+    priority: secondary
+    level: TODO
+    keywords: [human pose estimation, 3D pose, hand pose, SMPL, motion capture]
+    arxiv: [cs.CV]
+    anchors:
+      - "OpenPose: Realtime Multi-Person 2D Pose Estimation using Part Affinity Fields (Cao et al., 2017)"
+      - "SMPL: A Skinned Multi-Person Linear Model (Loper et al., 2015)"
+      - "ViTPose: Simple Vision Transformer Baselines for Human Pose Estimation (Xu et al., 2022)"
+
+  - id: embodied
+    name: 具身智能 / 机器人
+    priority: secondary
+    level: TODO
+    keywords: [embodied AI, robot learning, vision-language-action, manipulation, sim-to-real]
+    arxiv: [cs.RO, cs.AI, cs.LG]
+    anchors:
+      - "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion (Chi et al., 2023)"
+      - "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control (Brohan et al., 2023)"
+      - "OpenVLA: An Open-Source Vision-Language-Action Model (Kim et al., 2024)"
+
+  - id: ml
+    name: 机器学习基础
+    priority: secondary
+    level: TODO
+    keywords: [statistical learning, generalization, probabilistic models, optimization theory]
+    arxiv: [cs.LG, stat.ML]
+    anchors: []   # 留空：由 Claude 按你的水平挑选
+
+reading:
+  deep_minutes_per_day: 90     # 精读每天大约多少分钟
+  skim_per_day: 4              # 跳读几篇（3–5）
+  core_ratio: 0.8              # 精读里核心方向的比例
