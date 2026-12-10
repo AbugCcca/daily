@@ -1,0 +1,7 @@
+# 网站用到的个人设置。仓库是公开的：这里写的东西任何人都能看到。
+# 天气模块按这个地点取数据（Open-Meteo，免费、不需要 key）。
+weather:
+  location: Brooklyn, NY     # 页面上显示的地名
+  latitude: 40.6782
+  longitude: -73.9442
+  timezone: America/New_York

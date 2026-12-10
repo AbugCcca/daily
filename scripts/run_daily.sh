@@ -66,7 +66,13 @@ if data["date"] != today:
     sys.exit(f"date 字段是 {data['date']}，应该是 {today}")
 if data.get("sample"):
     sys.exit("生成的日报带着 sample: true，应该去掉")
-down = [k for k in need[3:] if isinstance(data[k], dict) and data[k].get("status") == "unavailable"]
+optional = ["weather"]  # 顶栏天气：缺了不拦发布，只提醒（今日一卦在网页上现场起卦，不用生成）
+lacking = [k for k in optional if k not in data]
+if lacking:
+    print("提醒：没有生成 " + "、".join(lacking) + "，顶栏会显示「今天没拿到数据」")
+if "en" not in data:
+    print("提醒：没有 en 英文版，切到 EN 时会显示中文")
+down = [k for k in need[3:] + optional if isinstance(data.get(k), dict) and data[k].get("status") == "unavailable"]
 print("降级的模块：" + ("、".join(down) if down else "无"))
 try:
     import jsonschema
