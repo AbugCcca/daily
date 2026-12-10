@@ -1,0 +1,630 @@
+{
+  "date": "2026-12-07",
+  "issue": 142,
+  "generated_at": "2026-12-07T07:05:00-05:00",
+  "sample": true,
+  "weather": {
+    "location": "Brooklyn, NY",
+    "source": "Open-Meteo",
+    "fetched_at": "2026-12-07T07:02:00-05:00",
+    "current": {
+      "temp_c": 4,
+      "apparent_c": 1,
+      "code": 2,
+      "text": "少云"
+    },
+    "today": {
+      "high_c": 7,
+      "low_c": 1,
+      "code": 61,
+      "text": "午后转小雨",
+      "precip_prob": 65,
+      "precip_mm": 2.4,
+      "sunrise": "07:06",
+      "sunset": "16:28"
+    },
+    "hourly": [
+      { "time": "08:00", "temp_c": 3, "precip_prob": 10, "code": 2 },
+      { "time": "10:00", "temp_c": 5, "precip_prob": 15, "code": 2 },
+      { "time": "12:00", "temp_c": 7, "precip_prob": 25, "code": 3 },
+      { "time": "14:00", "temp_c": 7, "precip_prob": 55, "code": 61 },
+      { "time": "16:00", "temp_c": 5, "precip_prob": 65, "code": 61 },
+      { "time": "18:00", "temp_c": 4, "precip_prob": 40, "code": 51 },
+      { "time": "20:00", "temp_c": 3, "precip_prob": 20, "code": 3 },
+      { "time": "22:00", "temp_c": 2, "precip_prob": 10, "code": 1 }
+    ],
+    "line": "下午两三点起有小雨，回实验室带上折叠伞"
+  },
+  "fortune": {
+    "deck": "rws-1909",
+    "card": {
+      "id": "pentacles-08",
+      "name_zh": "星币八",
+      "name_en": "Eight of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "number": 8
+    },
+    "orientation": "upright",
+    "keywords": ["打磨细节", "稳步推进", "专注实验"],
+    "reading": "今天适合把宏大设想拆成可验证的小步。动作预测世界模型的长序列消融实验不必一次跑完所有组，先盯紧 64 帧隐空间漂移的那组对照；精读的《物理一致视频动力学》也正好进入实验设计章节，把方法和昨天的笔记串起来会很顺手。",
+    "advice": "一次雕好一枚硬币，比同时起十个草稿更省算力。"
+  },
+  "fx": {
+    "pair": "USD/CNY",
+    "latest": {
+      "spot": 7.2485,
+      "fix": 7.1932,
+      "change_7d": 0.0264,
+      "date": "2026-12-07",
+      "source": "CFETS / 离岸即期参考"
+    },
+    "series": [
+      { "date": "2026-11-08", "spot": 7.1680, "fix": 7.1450 },
+      { "date": "2026-11-09", "spot": 7.1715, "fix": null },
+      { "date": "2026-11-10", "spot": 7.1790, "fix": null },
+      { "date": "2026-11-11", "spot": 7.1842, "fix": 7.1520 },
+      { "date": "2026-11-12", "spot": 7.1910, "fix": 7.1565 },
+      { "date": "2026-11-13", "spot": 7.1885, "fix": 7.1580 },
+      { "date": "2026-11-14", "spot": 7.1960, "fix": 7.1612 },
+      { "date": "2026-11-15", "spot": 7.2040, "fix": 7.1650 },
+      { "date": "2026-11-16", "spot": 7.2015, "fix": null },
+      { "date": "2026-11-17", "spot": 7.2030, "fix": null },
+      { "date": "2026-11-18", "spot": 7.2110, "fix": 7.1695 },
+      { "date": "2026-11-19", "spot": 7.2165, "fix": 7.1720 },
+      { "date": "2026-11-20", "spot": 7.2090, "fix": 7.1705 },
+      { "date": "2026-11-21", "spot": 7.2145, "fix": 7.1738 },
+      { "date": "2026-11-22", "spot": 7.2210, "fix": 7.1760 },
+      { "date": "2026-11-23", "spot": 7.2195, "fix": null },
+      { "date": "2026-11-24", "spot": 7.2205, "fix": null },
+      { "date": "2026-11-25", "spot": 7.2180, "fix": 7.1780 },
+      { "date": "2026-11-26", "spot": 7.2240, "fix": 7.1810 },
+      { "date": "2026-11-27", "spot": 7.2190, "fix": 7.1795 },
+      { "date": "2026-11-28", "spot": 7.2255, "fix": 7.1822 },
+      { "date": "2026-11-29", "spot": 7.2215, "fix": 7.1808 },
+      { "date": "2026-11-30", "spot": 7.2221, "fix": null },
+      { "date": "2026-12-01", "spot": 7.2260, "fix": 7.1835 },
+      { "date": "2026-12-02", "spot": 7.2310, "fix": 7.1860 },
+      { "date": "2026-12-03", "spot": 7.2348, "fix": 7.1882 },
+      { "date": "2026-12-04", "spot": 7.2395, "fix": 7.1904 },
+      { "date": "2026-12-05", "spot": 7.2430, "fix": 7.1918 },
+      { "date": "2026-12-06", "spot": 7.2450, "fix": null },
+      { "date": "2026-12-07", "spot": 7.2485, "fix": 7.1932 }
+    ],
+    "summary": "即期小幅走高至 7.2485，近七日累计上行 264 点，中间价仍稳在 7.19 一线。",
+    "analysis": "12 月第一周美元指数维持在 106.4 附近高位震荡，美债 10 年期收益率回升令在岸与离岸即期汇率缓慢试探 7.25 关口。中间价继续通过逆周期因子过滤单边波动，即期与中间价偏离维持在 550 点左右，短期内更像阶梯式盘整而非急贬。",
+    "for_you": "如果近期有把人民币换成美元交下学期房租或买机票的计划，这周汇率偏高，不必一次性全换；若手里拿的是美元科研津贴，反而是把部分美元汇回国内账户的好窗口。",
+    "drivers": [
+      {
+        "direction": "up",
+        "title": "美债收益率与年底美元流动性偏紧",
+        "detail": "美联储 12 月议息前市场调降明年降息次数预期，美元短端利率支撑明显。",
+        "source_url": "https://example.com/fx/treasury-yield-dec"
+      },
+      {
+        "direction": "down",
+        "title": "中间价保持温和引导",
+        "detail": "中间价每日上调幅度显著小于隔夜美元波动，限制了即期单日跳空空间。",
+        "source_url": "https://example.com/fx/pboc-fixing-note"
+      },
+      {
+        "direction": "up",
+        "title": "年末贸易与分红购汇需求",
+        "detail": "12 月上旬跨国企业例行结算叠加年末购汇，对美元买盘形成托底。",
+        "source_url": "https://example.com/fx/year-end-flow"
+      }
+    ],
+    "forecasts": [
+      { "org": "高盛研究", "target": "7.28", "horizon": "2027 Q1", "published": "2026-12-04", "source_url": "https://example.com/fx/gs-q1" },
+      { "org": "瑞银财富", "target": "7.20", "horizon": "3 个月", "published": "2026-12-02", "source_url": "https://example.com/fx/ubs-3m" },
+      { "org": "中金宏观", "target": "7.22", "horizon": "年底区间中枢", "published": "2026-12-05", "source_url": "https://example.com/fx/cicc-dec" }
+    ]
+  },
+  "tasks": {
+    "note": "本周三下午组会要汇报长时序物理一致性消融结果，周二晚上前把 4 组可视化视频导出。",
+    "note_private": true,
+    "items": [
+      {
+        "id": "wm-rollout",
+        "name": "Action-Conditioned World Model 长程 Rollout",
+        "project": "World Model",
+        "status": "进行中",
+        "private": true,
+        "line": "修复 64 帧后物体边界模糊，对比隐空间 EMA 目标网络",
+        "now": "在 4xH100 节点上重跑 128-frame rollout 评测，补充 FVD 与物理碰撞穿透率指标。",
+        "done": "已排查出历史上下文窗口掩码在跨 chunk 拼接时的位置编码错位问题。",
+        "next": "今晚看 30k steps 的验证集曲线，若稳定则全量扩展到 BridgeData V2 轨迹。",
+        "changed": true
+      },
+      {
+        "id": "embodied-vla",
+        "name": "桌面抓取 VLA 策略微调基线",
+        "project": "具身智能",
+        "status": "待讨论",
+        "private": true,
+        "line": "高频动作分块在插拔任务上抖动较大，需和合作者确认观测延迟",
+        "now": "整理了 50 条真机失败案例的末端位姿误差分布图，等待下午同步。",
+        "done": "完成了 8Hz 与 20Hz 控制频率的仿真对比基准。",
+        "next": "组会前与师兄对齐相机外参标定脚本，决定是否引入触觉力反馈 token。",
+        "changed": false
+      },
+      {
+        "id": "video-token",
+        "name": "时空压缩 Tokenizer 重建测试",
+        "project": "视频生成",
+        "status": "排队",
+        "private": false,
+        "line": "等 H100 队列空出后跑 8x8x4 压缩比的高频纹理重建",
+        "now": "脚本与 config 已冻结在实验分支 `exp/causal-vae-v3`，排队编号 #418。",
+        "done": "写完了因果卷积边界 padding 单元测试，PSNR 回归基线对齐。",
+        "next": "拿到卡后先跑 24 小时小样本，确认运动快速镜头下不出现闪烁伪影。",
+        "changed": false
+      },
+      {
+        "id": "llm-planner",
+        "name": "LLM 任务分解器工具调用评测集",
+        "project": "LLM",
+        "status": "完成",
+        "private": false,
+        "line": "120 条家庭长程操作指令的 JSON 约束评测脚本已合并",
+        "now": "评测报告已存档至共享文档，本周作为后续 VLA 高层规划模块的对照基线。",
+        "done": "修复了多步状态回溯中的格式幻觉，准确率从 81% 提至 94%。",
+        "next": "下周再把失败样例补充进微调语料，今日无需继续投入。",
+        "changed": true
+      }
+    ]
+  },
+  "frontier": {
+    "items": [
+      {
+        "title": "交互式世界模拟器向 60 秒长程记忆演进：隐状态键值缓存压缩新基准",
+        "source": "MIT CSAIL Blog",
+        "date": "2026-12-06",
+        "direction": "World Model",
+        "gist": "提出分层空间记忆池化，在保持第一视角导航几何一致性的同时将显存占用压低 42%。",
+        "why": "直接对应你当前在做的 128 帧 rollout 记忆漂移问题，其中的空间锚点索引写法可以借鉴到跨 chunk 注意力里。",
+        "url": "https://example.com/frontier/spatial-kv-world-model"
+      },
+      {
+        "title": "流匹配视频生成中的无分类器引导蒸馏与少步采样收敛性报告",
+        "source": "arXiv Digest",
+        "date": "2026-12-05",
+        "direction": "视频生成",
+        "gist": "通过轨迹曲率正则化，将视频流匹配模型从 32 步压缩至 4 步且动态自然度几乎无损。",
+        "why": "如果你后续要把视频世界模型接进在线机器人规划闭环，4 步推理延迟是能否实时 roll-out 的关键门槛。",
+        "url": "https://example.com/frontier/flow-matching-distill"
+      },
+      {
+        "title": "灵巧手操作中的触觉—视觉跨模态预训练开源数据集发布",
+        "source": "Robotics Commons",
+        "date": "2026-12-05",
+        "direction": "具身智能",
+        "gist": "包含 1.8 万条高密度手指阵列触觉与多视角 RGB-D 同步轨迹，附带仿真器插件。",
+        "why": "能用来验证你桌面插拔任务中纯视觉策略的盲区，尤其是遮挡瞬间的接触状态判断。",
+        "url": "https://example.com/frontier/tactile-vis-dataset"
+      }
+    ]
+  },
+  "talks": {
+    "items": [
+      {
+        "title": "从像素预测到物理因果表征：世界模型的下一道坎",
+        "kind": "演讲",
+        "length": "42 分钟",
+        "desc": "梳理了自回归视频模型与潜空间动力学模型在长程规划上的误差累积机制。",
+        "why": "演讲后半段专门对比了像素空间重建与 JEPA 式抽象预测的样本效率，适合给组会 slide 找论据。",
+        "url": "https://example.com/talks/world-model-causal-rep"
+      },
+      {
+        "title": "斯坦福机器人学习研讨课：动作分块、扩散策略与实时控制频率",
+        "kind": "公开课",
+        "length": "58 分钟",
+        "desc": "拆解了 Action Chunking 在高频闭环控制中的时间一致性平滑技巧。",
+        "why": "你在桌面抓取 VLA 上遇到的动作抖动问题，课上第 32 分钟推导的指数加权滑窗法能直接试。",
+        "url": "https://example.com/talks/action-chunking-seminar"
+      },
+      {
+        "title": "长上下文推理与多模态 Agent 评测陷阱圆桌",
+        "kind": "播客",
+        "length": "36 分钟",
+        "desc": "讨论了合成轨迹评估为什么经常高估模型在真实分布偏移下的鲁棒性。",
+        "why": "通勤地铁上听一遍，有助于检查你刚合并的 LLM 评测集有没有隐含数据泄露。",
+        "url": "https://example.com/talks/agent-eval-podcast"
+      }
+    ]
+  },
+  "gaps": {
+    "items": [
+      {
+        "title": "连续归一化流与 Rectified Flow 的雅可比迹估计",
+        "for": "加速视频世界模型多步采样",
+        "when": "现在",
+        "why": "只看懂了目标函数形式，但在改写隐空间步长调度时容易忽略散度项对采样稳定性的影响。",
+        "how": "花 40 分钟手推一遍 Hutchinson 迹估计与直线轨迹正则化的等价变形。",
+        "url": "https://example.com/gaps/rectified-flow-notes"
+      },
+      {
+        "title": "SE(3) 李群上的位姿插值与接触力控制坐标系转换",
+        "for": "具身智能 VLA 末端动作平滑",
+        "when": "现在",
+        "why": "直接对欧拉角做线性加权会在万向节死锁附近产生跳变，可能是抖动来源之一。",
+        "how": "把组内工具库里的四元数 SLERP 换成李代数 se(3) 切空间增量表示并加单元测试。",
+        "url": "https://example.com/gaps/se3-control"
+      },
+      {
+        "title": "FlashAttention-3 异步 Warp 调度与 FP8 量化误差边界",
+        "for": "长视频序列训练显存优化",
+        "when": "下个月",
+        "why": "当上下文帧数翻倍到 256 帧时，默认 BF16 吞吐将成为主要瓶颈。",
+        "how": "在空闲周末复现一次块状缩放 FP8 注意力核的基准测试脚本。",
+        "url": "https://example.com/gaps/fa3-fp8"
+      },
+      {
+        "title": "贝叶斯实验设计与主动采样在真机数据收集中的应用",
+        "for": "降低真机遥操作标注成本",
+        "when": "以后",
+        "why": "当前靠人工经验挑失败场景效率太低，需要一套不确定性驱动的采集策略。",
+        "how": "先收藏 2 篇代表性综述，等手头论文投稿结束后再系统梳理。",
+        "url": null
+      }
+    ]
+  },
+  "cheer": {
+    "headline": "研究里的绝大多数突破，都是在「昨天以为跑废的实验日志」里翻出来的。",
+    "body": "布鲁克林十二月的天黑得早，四点半窗外就开始泛蓝。不要因为一条验证曲线走平就怀疑整条技术路线——先看清楚是表征没对齐，还是工程里一个小小的索引越界在捣鬼。今天把精力留给最重要的一组消融，其他的安心交给队列。",
+    "tip": {
+      "title": "防实验跑偏的 15 分钟检查表",
+      "steps": [
+        "开新实验前先用 1 个 batch 过拟合，确认 loss 能贴近零点再放大数据量。",
+        "把今天要改的超参数写成不超过三行的假设，贴在实验记录第一行。",
+        "下午五点前导出至少一段对比可视化，避免只看标量指标做判断。"
+      ]
+    }
+  },
+  "keywords": {
+    "summary": "今日线索集中在长程时空记忆、视频流匹配与高频动作平滑三个交汇点。",
+    "items": [
+      { "tag": "隐空间动力学", "weight": 3, "meaning": "不直接在像素空间自回归，而在压缩后的语义—物理潜空间预测未来状态，大幅降低长程漂移。" },
+      { "tag": "Action Chunking", "weight": 3, "meaning": "一次预测未来一小段连续动作序列而非单步动作，配合时间融合缓解高频控制抖动。" },
+      { "tag": "流匹配蒸馏", "weight": 2, "meaning": "拉直采样轨迹并压缩采样步数，让视频生成速度逼近在线规划可用的实时区间。" },
+      { "tag": "时空记忆缓存", "weight": 2, "meaning": "在长视频或导航世界模型中保留关键历史空间锚点，防止转身回看时场景遗忘。" },
+      { "tag": "触觉对齐", "weight": 1, "meaning": "将指尖接触力觉信号与视觉观测映射到同一表征空间，补足遮挡阶段的物理感知。" },
+      { "tag": "SE(3) 增量控制", "weight": 1, "meaning": "在三维刚体运动群上做平滑动作插值，避免欧拉角奇异点导致的机械臂抽动。" }
+    ]
+  },
+  "papers": {
+    "deep": {
+      "id": "phyworld-2026",
+      "title": "PhyMem: 面向长程交互视频生成的可微物理记忆世界模型",
+      "authors": "Lin et al.",
+      "year": 2026,
+      "venue": "NeurIPS 2026",
+      "direction": "World Model",
+      "day": 2,
+      "total_days": 3,
+      "today_plan": "精读第 4 节实验设计与消融分析（Table 2 & Fig. 5），对照自己昨天发现的位置编码错位问题。",
+      "why": "它用很干净的隐状态残差记忆机制解决了 100+ 帧后物体消失的通病，实验对照也做得极扎实，正好用来校准你周三组会的评测指标。",
+      "last_silk": "第 1 天记下：作者把动力学预测拆成「快变的视觉外观流」和「慢变的几何占据栅格」，或许能解释为什么我们单流隐空间总在碰撞瞬间糊掉。",
+      "questions": [
+        "几何占据栅格的隐监督信号在无深度真值视频上是怎么自举训练的？",
+        "如果把动作条件从离散键盘输入换成连续末端位姿增量，记忆更新门控需要改吗？",
+        "Table 2 里 128 帧后的 FVD 下降有多少来自记忆模块，多少来自更强的 Causal VAE？"
+      ],
+      "pdf_url": "https://example.com/papers/phymem-2026.pdf",
+      "abs_url": "https://example.com/papers/phymem-2026-abs",
+      "open_access": true
+    },
+    "skim": [
+      {
+        "title": "ChunkSmooth: 面向灵巧操作 VLA 的时序一致动作去抖动框架",
+        "authors": "Park et al.",
+        "date": "2026-12",
+        "direction": "具身智能",
+        "takeaway": "在双步推理重叠区间引入速度连续正则项，真机插拔成功率提升 11%。",
+        "why": "不用重训大模型底座就能插到推理端测试，今天下午和师兄讨论可以直接拿它当备选方案。",
+        "pdf_url": "https://example.com/papers/chunksmooth.pdf",
+        "abs_url": "https://example.com/papers/chunksmooth-abs"
+      },
+      {
+        "title": "4-Step Video World Simulators via Trajectory Consistency",
+        "authors": "Chen & Gupta",
+        "date": "2026-12",
+        "direction": "视频生成",
+        "takeaway": "用跨步一致性损失将交互视频生成压缩至 4 步，单帧延迟压到 38ms。",
+        "why": "提供了非常清晰的蒸馏超参配比，适合作为你后续加速 rollout 的参考。",
+        "pdf_url": null,
+        "abs_url": "https://example.com/papers/4step-sim-abs"
+      },
+      {
+        "title": "Grounded Planning with Structured Failure Memory for Embodied LLMs",
+        "authors": "Alvarez et al.",
+        "date": "2026-11",
+        "direction": "LLM",
+        "takeaway": "让高层语言规划器显式检索历史失败状态图，减少重复无效试探。",
+        "why": "和你刚收尾的家庭长程评测集场景高度重合，顺手看看他们的错误分类维度。",
+        "pdf_url": "https://example.com/papers/failure-memory.pdf",
+        "abs_url": "https://example.com/papers/failure-memory-abs"
+      },
+      {
+        "title": "Revisiting Temporal Compression Ratios in Causal Video Tokenizers",
+        "authors": "Wu et al.",
+        "date": "2026-12",
+        "direction": "视频生成",
+        "takeaway": "系统对比 4x 与 8x 时间压缩对快速运动物体边缘保真度的影响。",
+        "why": "正好在你排队跑 `exp/causal-vae-v3` 之前，确认 8x8x4 压缩比是不是合理甜点。",
+        "pdf_url": "https://example.com/papers/causal-ratio.pdf",
+        "abs_url": "https://example.com/papers/causal-ratio-abs"
+      }
+    ]
+  },
+  "en": {
+    "weather": {
+      "current": { "text": "Partly Cloudy" },
+      "today": { "text": "Afternoon Light Rain" },
+      "line": "Light rain expected around 2–3 PM; pack a compact umbrella for the lab"
+    },
+    "fortune": {
+      "keywords": ["Craft Details", "Steady Iteration", "Focused Experiments"],
+      "reading": "A good day to break ambitious research ideas into verifiable steps. Rather than launching every long-horizon ablation for the action-conditioned world model at once, focus on the 64-frame latent drift comparison. Your deep-read paper on physically consistent video dynamics also reaches its experimental section today—linking its setup to yesterday's notes will flow naturally.",
+      "advice": "Carve one clean coin at a time; it saves more compute than ten rough drafts."
+    },
+    "fx": {
+      "latest": { "source": "CFETS / Offshore Spot Ref." },
+      "summary": "Spot edged up to 7.2485 (+264 bps over 7 days), while the PBOC fix held steady near 7.19.",
+      "analysis": "The US Dollar Index hovered near 106.4 in the first week of December as firmer 10-year Treasury yields nudged USD/CNY toward 7.25. Counter-cyclical midpoint guidance kept daily swings contained, leaving the spot-to-fix spread around 550 bps in a gradual grind rather than a sharp breakout.",
+      "for_you": "If you plan to convert RMB to USD for next semester's rent or flights, this week's rate is elevated—consider splitting conversions instead of converting all at once. Conversely, converting part of a USD stipend back to RMB looks favorable.",
+      "drivers": [
+        {
+          "direction": "up",
+          "title": "Firm US Treasury yields & year-end USD liquidity",
+          "detail": "Pared-back rate-cut expectations ahead of the December FOMC meeting continue to support short-end USD rates.",
+          "source_url": "https://example.com/fx/treasury-yield-dec"
+        },
+        {
+          "direction": "down",
+          "title": "Steady midpoint guidance",
+          "detail": "Daily fixing adjustments stayed notably smaller than overnight USD moves, capping single-day gap risk.",
+          "source_url": "https://example.com/fx/pboc-fixing-note"
+        },
+        {
+          "direction": "up",
+          "title": "Seasonal corporate & dividend USD demand",
+          "detail": "Early-December cross-border settlements and year-end FX hedging keep a bid under USD/CNY.",
+          "source_url": "https://example.com/fx/year-end-flow"
+        }
+      ],
+      "forecasts": [
+        { "org": "Goldman Sachs Research", "target": "7.28", "horizon": "2027 Q1", "published": "2026-12-04", "source_url": "https://example.com/fx/gs-q1" },
+        { "org": "UBS Wealth", "target": "7.20", "horizon": "3 Months", "published": "2026-12-02", "source_url": "https://example.com/fx/ubs-3m" },
+        { "org": "CICC Macro", "target": "7.22", "horizon": "Year-end Center", "published": "2026-12-05", "source_url": "https://example.com/fx/cicc-dec" }
+      ]
+    },
+    "tasks": {
+      "note": "Wednesday afternoon lab meeting covers long-horizon physical consistency ablations; export the 4 comparison videos by Tuesday night.",
+      "items": [
+        {
+          "id": "wm-rollout",
+          "name": "Action-Conditioned World Model Long Rollout",
+          "project": "World Model",
+          "status": "进行中",
+          "private": true,
+          "line": "Fix object boundary blur past 64 frames; compare latent EMA target network",
+          "now": "Re-running 128-frame rollout evaluation on 4xH100 nodes with FVD and collision penetration metrics.",
+          "done": "Isolated the positional encoding offset in history context masks across stitched chunks.",
+          "next": "Inspect 30k-step validation curves tonight before scaling to full BridgeData V2 trajectories.",
+          "changed": true
+        },
+        {
+          "id": "embodied-vla",
+          "name": "Tabletop Manipulation VLA Fine-tuning Baseline",
+          "project": "Embodied AI",
+          "status": "待讨论",
+          "private": true,
+          "line": "High-frequency action chunking jitters on peg-insertion; sync on observation latency",
+          "now": "Plotted end-effector pose error across 50 real-robot failure episodes ahead of this afternoon's sync.",
+          "done": "Completed 8Hz vs. 20Hz control frequency ablation in simulation.",
+          "next": "Align camera extrinsic calibration scripts with labmate and decide on tactile feedback tokens.",
+          "changed": false
+        },
+        {
+          "id": "video-token",
+          "name": "Spatiotemporal Tokenizer Reconstruction Test",
+          "project": "Video Gen",
+          "status": "排队",
+          "private": false,
+          "line": "Waiting for H100 queue slot to test 8x8x4 high-frequency texture reconstruction",
+          "now": "Scripts and configs frozen on branch `exp/causal-vae-v3`, queue ticket #418.",
+          "done": "Added unit tests for causal conv boundary padding; PSNR regression baseline matches.",
+          "next": "Run a 24-hour pilot once allocated to check for flicker on fast-motion clips.",
+          "changed": false
+        },
+        {
+          "id": "llm-planner",
+          "name": "LLM Task Decomposer Tool-Use Benchmark",
+          "project": "LLM",
+          "status": "完成",
+          "private": false,
+          "line": "Merged JSON-constrained eval suite across 120 long-horizon household instructions",
+          "now": "Report archived in shared docs as the baseline for upcoming high-level VLA planning.",
+          "done": "Resolved format hallucinations during multi-step backtracking, lifting accuracy from 81% to 94%.",
+          "next": "Fold failure cases into fine-tuning data next week; no action needed today.",
+          "changed": true
+        }
+      ]
+    },
+    "frontier": {
+      "items": [
+        {
+          "title": "Interactive World Simulators Scale to 60s Memory via Compressed Latent KV Caches",
+          "source": "MIT CSAIL Blog",
+          "date": "2026-12-06",
+          "direction": "World Model",
+          "gist": "Introduces hierarchical spatial memory pooling that cuts VRAM by 42% while preserving first-person geometric consistency.",
+          "why": "Directly addresses your 128-frame rollout memory drift; the spatial anchor indexing can transfer to your cross-chunk attention.",
+          "url": "https://example.com/frontier/spatial-kv-world-model"
+        },
+        {
+          "title": "Classifier-Free Guidance Distillation & Few-Step Convergence in Video Flow Matching",
+          "source": "arXiv Digest",
+          "date": "2026-12-05",
+          "direction": "Video Gen",
+          "gist": "Trajectory curvature regularization compresses video flow matching from 32 steps to 4 with minimal motion quality loss.",
+          "why": "Crucial latency threshold if you plan to plug a video world model into real-time robot planning loops.",
+          "url": "https://example.com/frontier/flow-matching-distill"
+        },
+        {
+          "title": "Open Tactile-Vision Pretraining Dataset for Dexterous Manipulation Released",
+          "source": "Robotics Commons",
+          "date": "2026-12-05",
+          "direction": "Embodied AI",
+          "gist": "18k synchronized high-density fingertip tactile arrays paired with multi-view RGB-D trajectories and simulator plugins.",
+          "why": "Useful for probing blind spots of vision-only policies on your peg-insertion task during occlusion.",
+          "url": "https://example.com/frontier/tactile-vis-dataset"
+        }
+      ]
+    },
+    "talks": {
+      "items": [
+        {
+          "title": "From Pixel Prediction to Physical Causal Representations: Next Hurdles for World Models",
+          "kind": "演讲",
+          "length": "42 min",
+          "desc": "Compares error accumulation in autoregressive pixel video models versus latent-space dynamics models.",
+          "why": "The second half contrasts pixel reconstruction with JEPA-style abstract prediction—great material for Wednesday's slides.",
+          "url": "https://example.com/talks/world-model-causal-rep"
+        },
+        {
+          "title": "Stanford Robot Learning Seminar: Action Chunking, Diffusion Policies & Control Frequency",
+          "kind": "公开课",
+          "length": "58 min",
+          "desc": "Breaks down temporal smoothing techniques for action chunking in high-frequency closed-loop control.",
+          "why": "Minute 32 derives an exponential weighted sliding window you can test directly on your jittery VLA baseline.",
+          "url": "https://example.com/talks/action-chunking-seminar"
+        },
+        {
+          "title": "Roundtable: Long-Context Reasoning & Multimodal Agent Evaluation Pitfalls",
+          "kind": "播客",
+          "length": "36 min",
+          "desc": "Discusses why synthetic trajectory evals often overestimate robustness under real distribution shift.",
+          "why": "Worth listening on the subway to sanity-check your newly merged LLM benchmark for subtle leakage.",
+          "url": "https://example.com/talks/agent-eval-podcast"
+        }
+      ]
+    },
+    "gaps": {
+      "items": [
+        {
+          "title": "Jacobian Trace Estimation for Continuous Normalizing & Rectified Flows",
+          "for": "Faster multi-step world model sampling",
+          "when": "现在",
+          "why": "Easy to miss how divergence terms affect stability when modifying latent step schedules.",
+          "how": "Spend 40 minutes deriving Hutchinson trace estimation and straight-trajectory regularization by hand.",
+          "url": "https://example.com/gaps/rectified-flow-notes"
+        },
+        {
+          "title": "SE(3) Lie Group Pose Interpolation & Contact-Force Frame Transforms",
+          "for": "Smoothing VLA end-effector trajectories",
+          "when": "现在",
+          "why": "Linear blending on Euler angles jumps near gimbal lock, likely worsening action jitter.",
+          "how": "Swap Euler interpolation in the lab utility lib for se(3) tangent-space increments with unit tests.",
+          "url": "https://example.com/gaps/se3-control"
+        },
+        {
+          "title": "FlashAttention-3 Async Warp Scheduling & FP8 Quantization Error Bounds",
+          "for": "Memory optimization for 256-frame video training",
+          "when": "下个月",
+          "why": "BF16 throughput becomes the main bottleneck once context length doubles to 256 frames.",
+          "how": "Reproduce a block-scaled FP8 attention kernel benchmark on a quiet weekend.",
+          "url": "https://example.com/gaps/fa3-fp8"
+        },
+        {
+          "title": "Bayesian Experimental Design & Active Sampling for Real-Robot Data",
+          "for": "Cutting teleoperation labeling cost",
+          "when": "以后",
+          "why": "Manual selection of failure cases does not scale; need uncertainty-driven collection.",
+          "how": "Bookmark 2 survey papers and revisit after the current submission deadline.",
+          "url": null
+        }
+      ]
+    },
+    "cheer": {
+      "headline": "Most real breakthroughs in research are uncovered inside logs you thought were broken yesterday.",
+      "body": "December evenings in Brooklyn turn dark by 4:30 PM. Don't doubt an entire architecture just because one validation curve plateaus—check whether it's a representation mismatch or a tiny indexing bug first. Save your focus for the key ablation today and let the cluster queue handle the rest.",
+      "tip": {
+        "title": "15-Minute Pre-Run Sanity Checklist",
+        "steps": [
+          "Overfit a single batch first and verify loss approaches zero before scaling up.",
+          "Write the hypothesis for today's hyperparameter change in three lines at the top of the log.",
+          "Export at least one side-by-side rollout video before 5 PM instead of trusting scalars alone."
+        ]
+      }
+    },
+    "keywords": {
+      "summary": "Today's signals converge on long-horizon latent memory, video flow matching, and smooth high-frequency control.",
+      "items": [
+        { "tag": "Latent Dynamics", "weight": 3, "meaning": "Predicting future states in a compressed semantic-physical latent space rather than raw pixels to curb drift." },
+        { "tag": "Action Chunking", "weight": 3, "meaning": "Predicting short continuous action segments with temporal ensembling to suppress control jitter." },
+        { "tag": "Flow Distillation", "weight": 2, "meaning": "Straightening sampling paths to push video generation latency into real-time planning territory." },
+        { "tag": "Spatiotemporal KV", "weight": 2, "meaning": "Retaining key spatial anchors across long video rollouts so scenes stay consistent when revisiting views." },
+        { "tag": "Tactile Alignment", "weight": 1, "meaning": "Mapping fingertip force signals into the visual representation space to handle contact under occlusion." },
+        { "tag": "SE(3) Control", "weight": 1, "meaning": "Interpolating rigid-body poses directly on SE(3) to avoid Euler-angle singularities." }
+      ]
+    },
+    "papers": {
+      "deep": {
+        "title": "PhyMem: Differentiable Physical Memory World Models for Long-Horizon Interactive Video",
+        "direction": "World Model",
+        "today_plan": "Read Section 4 experiments & ablations (Table 2 & Fig. 5) alongside yesterday's positional offset findings.",
+        "why": "Uses a clean latent residual memory to prevent objects from vanishing past 100+ frames—its ablations are ideal for calibrating Wednesday's evaluation metrics.",
+        "last_silk": "Day 1 note: Splitting dynamics into a fast visual appearance stream and a slow geometric occupancy grid may explain why our single-stream latent blurs at collisions.",
+        "questions": [
+          "How is the latent occupancy grid bootstrapped on videos without ground-truth depth?",
+          "Does the memory gating need modification when action inputs switch from discrete keys to continuous SE(3) deltas?",
+          "In Table 2, how much of the 128-frame FVD gain comes from the memory module versus a stronger Causal VAE?"
+        ]
+      },
+      "skim": [
+        {
+          "title": "ChunkSmooth: Temporally Consistent Action De-Jittering for Dexterous VLAs",
+          "authors": "Park et al.",
+          "date": "2026-12",
+          "direction": "Embodied AI",
+          "takeaway": "Adds a velocity continuity regularizer across overlapping inference windows, lifting real insertion success by 11%.",
+          "why": "Drop-in at inference time without retraining the backbone—worth bringing to today's sync.",
+          "pdf_url": "https://example.com/papers/chunksmooth.pdf",
+          "abs_url": "https://example.com/papers/chunksmooth-abs"
+        },
+        {
+          "title": "4-Step Video World Simulators via Trajectory Consistency",
+          "authors": "Chen & Gupta",
+          "date": "2026-12",
+          "direction": "Video Gen",
+          "takeaway": "Distills interactive video generation to 4 steps with 38ms per-frame latency.",
+          "why": "Provides clear hyperparameter ratios useful for accelerating your rollout loop later.",
+          "pdf_url": null,
+          "abs_url": "https://example.com/papers/4step-sim-abs"
+        },
+        {
+          "title": "Grounded Planning with Structured Failure Memory for Embodied LLMs",
+          "authors": "Alvarez et al.",
+          "date": "2026-11",
+          "direction": "LLM",
+          "takeaway": "Queries structured failure graphs during high-level planning to cut repeated dead-end retries.",
+          "why": "Closely matches your household long-horizon benchmark; worth checking their error taxonomy.",
+          "pdf_url": "https://example.com/papers/failure-memory.pdf",
+          "abs_url": "https://example.com/papers/failure-memory-abs"
+        },
+        {
+          "title": "Revisiting Temporal Compression Ratios in Causal Video Tokenizers",
+          "authors": "Wu et al.",
+          "date": "2026-12",
+          "direction": "Video Gen",
+          "takeaway": "Systematically compares 4x vs. 8x temporal compression on fast-moving object edges.",
+          "why": "Confirms whether 8x8x4 is the right sweet spot before your queued `exp/causal-vae-v3` run starts.",
+          "pdf_url": "https://example.com/papers/causal-ratio.pdf",
+          "abs_url": "https://example.com/papers/causal-ratio-abs"
+        }
+      ]
+    }
+  }
+}

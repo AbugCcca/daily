@@ -1,0 +1,356 @@
+{
+  "date": "2026-12-06",
+  "issue": 141,
+  "generated_at": "2026-12-06T07:10:00-05:00",
+  "sample": true,
+  "weather": {
+    "status": "unavailable",
+    "reason": "Open-Meteo 纽约布鲁克林节点清晨超时，未返回逐时预报",
+    "reason_en": "Open-Meteo Brooklyn endpoint timed out this morning"
+  },
+  "fortune": {
+    "deck": "rws-1909",
+    "card": {
+      "id": "swords-04",
+      "name_zh": "宝剑四",
+      "name_en": "Four of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "number": 4
+    },
+    "orientation": "reversed",
+    "keywords": ["强制休整", "避免过载", "清理队列"],
+    "reading": "周日抽到逆位宝剑四，提醒你「休息」本身也需要刻意执行，别在看似放松的周末里又悄悄开三组消融脚本。今天没有安排论文精读，适合只把下周组会要看的目录理清，然后去公园或咖啡馆把脑子放空两小时。",
+    "advice": "合上多余的终端窗口，留一段不被提醒打断的周日。"
+  },
+  "fx": {
+    "status": "unavailable",
+    "reason": "周日银行间外汇市场休市，暂无当日即期与中间价更新",
+    "reason_en": "Interbank FX markets are closed on Sunday; no spot or fix updates"
+  },
+  "tasks": {
+    "note": "周日以整理本周实验笔记与准备下周组会节奏为主，不新开重算力任务。",
+    "items": [
+      {
+        "id": "wm-rollout",
+        "name": "Action-Conditioned World Model 长程 Rollout",
+        "project": "World Model",
+        "status": "进行中",
+        "private": true,
+        "line": "定位跨 chunk 位置编码错位，准备周一晨间重跑验证",
+        "now": "已完成最小复现脚本的注意力权重可视化，确认第 65 帧起相对位置偏移。",
+        "done": "周六夜里把训练日志里最近两周的 checkpoint 做了统一归档。",
+        "next": "周一早上提交修复后的 128-frame rollout 验证任务。",
+        "changed": true
+      },
+      {
+        "id": "embodied-vla",
+        "name": "桌面抓取 VLA 策略微调基线",
+        "project": "具身智能",
+        "status": "排队",
+        "private": true,
+        "line": "汇总本周真机录像片段，挑出典型失败案例给下周讨论",
+        "now": "视频切片已按任务阶段分目录存好。",
+        "done": "完成 20Hz 控制频率仿真基准跑分。",
+        "next": "周一整理末端位姿误差散点图。",
+        "changed": false
+      },
+      {
+        "id": "weekly-review",
+        "name": "第 49 周研究复盘与下周计划",
+        "project": "周报",
+        "status": "待讨论",
+        "private": false,
+        "line": "在周报工作台里收拢本周四条研究线的进度与算力分配",
+        "now": "待从周日横幅进入周报工作台梳理下周优先级。",
+        "done": "已备份本周 4 篇扫读论文的批注摘要。",
+        "next": "敲定周三组会 10 分钟汇报主线。",
+        "changed": false
+      }
+    ]
+  },
+  "frontier": {
+    "items": [
+      {
+        "title": "2026 冬季多模态世界模型评测榜单更新：长程物理守恒成为首要扣分项",
+        "source": "Embodied Benchmark Weekly",
+        "date": "2026-12-05",
+        "direction": "World Model",
+        "gist": "新榜单把物体恒存性、动量连续性与遮挡恢复单列权重，纯像素扩散模型得分普遍下滑。",
+        "why": "印证了你把精力放在隐空间物理一致性而非单纯刷 FVD 分数的判断是对的。",
+        "url": "https://example.com/frontier/winter-wm-benchmark"
+      },
+      {
+        "title": "开源视频生成底座轻量 LoRA 适配指南：单卡 24G 下的时序保真技巧",
+        "source": "OpenVideo Notes",
+        "date": "2026-12-04",
+        "direction": "视频生成",
+        "gist": "总结了冻结空间注意力、仅微调时间混合层时的学习率与正则经验区间。",
+        "why": "当实验室 H100 紧张时，这套轻量化配方很适合在本地工作站先做快速想法验证。",
+        "url": "https://example.com/frontier/lightweight-temporal-lora"
+      }
+    ]
+  },
+  "talks": {
+    "items": [
+      {
+        "title": "科研写作里的「反直觉摘要」：如何用三句话讲清为什么现有方法会失败",
+        "kind": "视频",
+        "length": "24 分钟",
+        "desc": "以几篇高引机器人与视觉论文为例，拆解引言第一页的问题张力写法。",
+        "why": "周日轻松看一看，顺便琢磨下个月投稿摘要怎么把「长程漂移」讲得更锋利。",
+        "url": "https://example.com/talks/paper-abstract-craft"
+      }
+    ]
+  },
+  "gaps": {
+    "items": [
+      {
+        "title": "视频评测指标 FVD / VBench 与人类物理直觉的相关性局限",
+        "for": "组会论文消融论证",
+        "when": "现在",
+        "why": "只报 FVD 经常被审稿人质疑无法反映物理合理性，需要补齐辅助评测维度。",
+        "how": "整理一份 3 个物理守恒辅助指标的轻量化计算脚本清单。",
+        "url": "https://example.com/gaps/physics-metrics"
+      },
+      {
+        "title": "分布式训练中的异步梯度累加与通信重叠调优",
+        "for": "多机扩展视频模型训练",
+        "when": "下个月",
+        "why": "目前 4 卡以上扩展效率只有 72%，通讯开销偏高。",
+        "how": "阅读 PyTorch FSDP2 通信钩子文档并做一次 profile。",
+        "url": "https://example.com/gaps/fsdp-overlap"
+      },
+      {
+        "title": "扩散模型与能量模型的统一视角",
+        "for": "长期方法论沉淀",
+        "when": "以后",
+        "why": "有助于理解评分函数与物理势能在动力学建模里的深层对应。",
+        "how": "寒假再通读经典讲义章节。",
+        "url": null
+      }
+    ]
+  },
+  "cheer": {
+    "headline": "周日最好的科研进展，是让紧绷了一周的注意力重新回到自己手里。",
+    "body": "布鲁克林今天虽然微寒，但只要肯给自己留两个小时不看终端和邮件，下周一早上的思路反而会清楚得多。把杂乱的想法留在周报工作台里收好，晚上早点休息。",
+    "tip": {
+      "title": "周日晚间轻整理 3 步",
+      "steps": [
+        "确认下周三组会只需要讲清哪一个核心结论。",
+        "把浏览器里超过 10 天的论文标签页收进待读列表后全部关掉。",
+        "设定周一早上第一件 30 分钟内就能启动的小事。"
+      ]
+    }
+  },
+  "keywords": {
+    "summary": "周日主题偏向复盘节奏、评测体系反思与轻量化实验验证。",
+    "items": [
+      { "tag": "物理恒存性", "weight": 3, "meaning": "物体在被短暂遮挡或移出视野后，仍保持原有形状与运动状态的一致性。" },
+      { "tag": "实验归档", "weight": 2, "meaning": "把零散的训练曲线与失败视频整理为可检索的周度线索，避免重复踩坑。" },
+      { "tag": "轻量验证", "weight": 2, "meaning": "在大规模集群排队前，用最小参数子集和本地卡先排除明显错漏。" },
+      { "tag": "精力恢复", "weight": 1, "meaning": "有意识地切断后台监控焦虑，为下周高密度实验留出认知余量。" }
+    ]
+  },
+  "papers": {
+    "deep": null,
+    "skim": [
+      {
+        "title": "Evaluating Physical Plausibility in Generated Videos Without Ground-Truth Simulators",
+        "authors": "Zhao et al.",
+        "date": "2026-12",
+        "direction": "World Model",
+        "takeaway": "利用光流加速度突变与刚体跟踪一致性构造无参考物理合理性打分器。",
+        "why": "正好作为周一挑选下一篇精读的候选，看看能不能直接用来给你的 rollout 视频打分。",
+        "pdf_url": "https://example.com/papers/eval-physics-noref.pdf",
+        "abs_url": "https://example.com/papers/eval-physics-noref-abs"
+      },
+      {
+        "title": "Minimalist Visuomotor Policies: When Less Context Beats Long History",
+        "authors": "Keller & Song",
+        "date": "2026-11",
+        "direction": "具身智能",
+        "takeaway": "在部分准静态抓取任务里，过长历史帧反而引入虚假相关性，2 帧窗口表现更稳。",
+        "why": "很值得在周三组会前对照检查一下我们 VLA 的历史帧长度设置。",
+        "pdf_url": null,
+        "abs_url": "https://example.com/papers/minimalist-visuomotor-abs"
+      },
+      {
+        "title": "Structured Scratchpads for Multi-Step Tool Use in Home Robotics",
+        "authors": "Mei et al.",
+        "date": "2026-12",
+        "direction": "LLM",
+        "takeaway": "在工具调用前强制输出前置条件检查表，长程任务中途失败率下降 18%。",
+        "why": "结构简洁，后续可以顺手补进家庭长程操作规划器的 prompt 模板里。",
+        "pdf_url": "https://example.com/papers/scratchpad-robotics.pdf",
+        "abs_url": "https://example.com/papers/scratchpad-robotics-abs"
+      }
+    ]
+  },
+  "en": {
+    "fortune": {
+      "keywords": ["Intentional Rest", "Avoid Overload", "Clear Queue"],
+      "reading": "Drawing the reversed Four of Swords on a Sunday is a reminder that rest requires deliberate boundaries—resist kicking off three extra ablation runs on a supposedly quiet weekend. With no deep-read paper scheduled today, outline Wednesday's meeting agenda and step out for a walk.",
+      "advice": "Close the extra terminal tabs and keep an uninterrupted Sunday afternoon."
+    },
+    "tasks": {
+      "note": "Sunday focus is organizing weekly lab notes and framing next week's meeting—no heavy GPU launches today.",
+      "items": [
+        {
+          "id": "wm-rollout",
+          "name": "Action-Conditioned World Model Long Rollout",
+          "project": "World Model",
+          "status": "进行中",
+          "private": true,
+          "line": "Pinpointed cross-chunk positional offset; queued Monday morning verification run",
+          "now": "Attention maps from the minimal repro confirm relative position shift starting at frame 65.",
+          "done": "Archived the past two weeks of training checkpoints Saturday night.",
+          "next": "Submit the patched 128-frame rollout run Monday morning.",
+          "changed": true
+        },
+        {
+          "id": "embodied-vla",
+          "name": "Tabletop Manipulation VLA Fine-tuning Baseline",
+          "project": "Embodied AI",
+          "status": "排队",
+          "private": true,
+          "line": "Gather this week's robot rollout clips and select failure cases for discussion",
+          "now": "Video slices organized by task stage.",
+          "done": "Finished 20Hz simulation baseline benchmark.",
+          "next": "Plot end-effector error scatter on Monday.",
+          "changed": false
+        },
+        {
+          "id": "weekly-review",
+          "name": "Week 49 Review & Next Week Plan",
+          "project": "Weekly",
+          "status": "待讨论",
+          "private": false,
+          "line": "Consolidate progress and GPU allocation across all four research threads in the workbench",
+          "now": "Ready to organize priorities via the Sunday workbench banner.",
+          "done": "Backed up annotated summaries of this week's 4 skimmed papers.",
+          "next": "Lock the 10-minute core takeaway for Wednesday's lab meeting.",
+          "changed": false
+        }
+      ]
+    },
+    "frontier": {
+      "items": [
+        {
+          "title": "Winter 2026 Multimodal World Model Leaderboard: Long-Horizon Physics Takes Top Penalty Weight",
+          "source": "Embodied Benchmark Weekly",
+          "date": "2026-12-05",
+          "direction": "World Model",
+          "gist": "Object permanence, momentum continuity, and occlusion recovery now carry dedicated scoring weights.",
+          "why": "Validates prioritizing latent physical consistency over raw FVD scores.",
+          "url": "https://example.com/frontier/winter-wm-benchmark"
+        },
+        {
+          "title": "Lightweight Temporal LoRA Guide for Open Video Models on Single 24GB GPUs",
+          "source": "OpenVideo Notes",
+          "date": "2026-12-04",
+          "direction": "Video Gen",
+          "gist": "Summarizes learning rates and regularization ranges when freezing spatial attention and tuning temporal layers.",
+          "why": "Handy for fast local prototyping whenever the lab H100 cluster is congested.",
+          "url": "https://example.com/frontier/lightweight-temporal-lora"
+        }
+      ]
+    },
+    "talks": {
+      "items": [
+        {
+          "title": "Counter-Intuitive Abstracts in Research Writing: Framing Why Current Methods Fail in 3 Sentences",
+          "kind": "视频",
+          "length": "24 min",
+          "desc": "Dissects opening-page tension across several high-impact robotics and vision papers.",
+          "why": "A light Sunday watch for sharpening how you frame 'long-horizon drift' in next month's draft.",
+          "url": "https://example.com/talks/paper-abstract-craft"
+        }
+      ]
+    },
+    "gaps": {
+      "items": [
+        {
+          "title": "Limits of FVD / VBench vs. Human Physical Intuition",
+          "for": "Lab meeting ablation arguments",
+          "when": "现在",
+          "why": "Reviewers often push back when papers report FVD alone without physical plausibility metrics.",
+          "how": "Compile a lightweight script checklist of 3 physical conservation metrics.",
+          "url": "https://example.com/gaps/physics-metrics"
+        },
+        {
+          "title": "Async Gradient Accumulation & Comm Overlap in Distributed Training",
+          "for": "Multi-node video model scaling",
+          "when": "下个月",
+          "why": "Scaling efficiency drops to 72% beyond 4 GPUs due to communication overhead.",
+          "how": "Read PyTorch FSDP2 comm-hook docs and run a quick profiler trace.",
+          "url": "https://example.com/gaps/fsdp-overlap"
+        },
+        {
+          "title": "Unified Perspective of Diffusion & Energy-Based Models",
+          "for": "Long-term foundations",
+          "when": "以后",
+          "why": "Clarifies the link between score functions and physical potential energy in dynamics.",
+          "how": "Read through the classic lecture notes over winter break.",
+          "url": null
+        }
+      ]
+    },
+    "cheer": {
+      "headline": "The best Sunday progress is reclaiming your own attention after a full week of experiments.",
+      "body": "It's crisp outside in Brooklyn today—give yourself two hours away from terminals and email, and Monday morning's thinking will feel twice as sharp. Park stray ideas in the weekly workbench and rest well tonight.",
+      "tip": {
+        "title": "3-Step Sunday Evening Reset",
+        "steps": [
+          "Decide on the single core takeaway you need to convey at Wednesday's lab meeting.",
+          "Archive browser paper tabs older than 10 days into your reading queue and close them.",
+          "Pick one 30-minute starter task for Monday morning."
+        ]
+      }
+    },
+    "keywords": {
+      "summary": "Sunday centers on weekly review cadence, evaluation rigor, and lightweight local checks.",
+      "items": [
+        { "tag": "Object Permanence", "weight": 3, "meaning": "Consistency of object geometry and motion across temporary occlusion or camera pan-aways." },
+        { "tag": "Run Archiving", "weight": 2, "meaning": "Consolidating scattered training curves and failure clips into searchable weekly notes." },
+        { "tag": "Lightweight Checks", "weight": 2, "meaning": "Catching obvious bugs on local cards with minimal subsets before queuing cluster jobs." },
+        { "tag": "Cognitive Rest", "weight": 1, "meaning": "Deliberately stepping off background monitoring to protect focus for Monday." }
+      ]
+    },
+    "papers": {
+      "deep": null,
+      "skim": [
+        {
+          "title": "Evaluating Physical Plausibility in Generated Videos Without Ground-Truth Simulators",
+          "authors": "Zhao et al.",
+          "date": "2026-12",
+          "direction": "World Model",
+          "takeaway": "Uses optical-flow acceleration spikes and rigid-body tracking consistency as a reference-free physics score.",
+          "why": "Strong candidate for Monday's next deep read to score your rollout videos automatically.",
+          "pdf_url": "https://example.com/papers/eval-physics-noref.pdf",
+          "abs_url": "https://example.com/papers/eval-physics-noref-abs"
+        },
+        {
+          "title": "Minimalist Visuomotor Policies: When Less Context Beats Long History",
+          "authors": "Keller & Song",
+          "date": "2026-11",
+          "direction": "Embodied AI",
+          "takeaway": "Long history windows can induce spurious correlations in quasi-static grasping; 2 frames perform more reliably.",
+          "why": "Worth checking against your current VLA history window length before Wednesday.",
+          "pdf_url": null,
+          "abs_url": "https://example.com/papers/minimalist-visuomotor-abs"
+        },
+        {
+          "title": "Structured Scratchpads for Multi-Step Tool Use in Home Robotics",
+          "authors": "Mei et al.",
+          "date": "2026-12",
+          "direction": "LLM",
+          "takeaway": "Enforcing precondition checklists before tool calls cuts mid-horizon failures by 18%.",
+          "why": "Clean prompt pattern you can drop straight into your household planner template.",
+          "pdf_url": "https://example.com/papers/scratchpad-robotics.pdf",
+          "abs_url": "https://example.com/papers/scratchpad-robotics-abs"
+        }
+      ]
+    }
+  }
+}
