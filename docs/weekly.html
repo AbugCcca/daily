@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>周报工作台 · 奉曰笏 Cici Daily</title>
+    <meta name="description" content="奉曰笏周报工作台：整理本周研究进展与规划下周节奏。" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/style.css" />
+  </head>
+  <body>
+    <div class="app-shell weekly-shell">
+      <header class="weekly-topbar">
+        <div class="weekly-topbar-left">
+          <a href="./index.html" class="back-link" id="weekly-back-link">← 回到日报</a>
+          <h1 class="weekly-title" id="weekly-title">周报工作台</h1>
+        </div>
+        <div class="weekly-topbar-right">
+          <button type="button" class="utility-btn" id="weekly-lang-btn" aria-label="一键切换中英文">
+            <span class="lang-active">中</span><span class="lang-sep" aria-hidden="true">/</span><span class="lang-muted">EN</span>
+          </button>
+          <div class="weekly-week-badge num" id="weekly-week-label">2026-W49</div>
+        </div>
+      </header>
+
+      <div class="weekly-workspace">
+        <aside class="weekly-sidebar" aria-label="周报模块列表">
+          <nav class="weekly-nav" id="weekly-module-list">
+            <button type="button" class="weekly-nav-item is-placeholder" disabled aria-disabled="true">本周回顾</button>
+            <button type="button" class="weekly-nav-item is-placeholder" disabled aria-disabled="true">任务看板</button>
+            <button type="button" class="weekly-nav-item is-placeholder" disabled aria-disabled="true">论文与讲座</button>
+            <button type="button" class="weekly-nav-item is-placeholder" disabled aria-disabled="true">下周规划</button>
+            <button type="button" class="weekly-nav-item is-placeholder" disabled aria-disabled="true">给这一周的话</button>
+          </nav>
+        </aside>
+
+        <main class="weekly-main" id="weekly-main">
+          <div class="weekly-empty">
+            <p class="weekly-empty-title" id="weekly-empty-title">周报工作台 · 设计中</p>
+            <p class="weekly-empty-sub" id="weekly-empty-sub">周日的日报会带你来这里</p>
+          </div>
+        </main>
+      </div>
+    </div>
+    <script type="module" src="./assets/weekly.js"></script>
+  </body>
+</html>

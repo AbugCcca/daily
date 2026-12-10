@@ -1,0 +1,1207 @@
+{
+ "id": "songwriting-4w",
+ "title": "四周写出第一首歌：美式民谣 × 说唱 · 中英混",
+ "sample": true,
+ "goal": "零基础写出、弹唱、在家录制并发行一首自己的歌：木吉他民谣底子，加一段说唱，中英文混写",
+ "why": "想从零学会完整做一首歌；这次不进录音棚，但成品要达到能上 Spotify、Apple Music 和网易云、QQ 音乐的发行标准",
+ "level_start": "入门",
+ "status": "进行中",
+ "start": "2026-12-08",
+ "end": "2027-01-04",
+ "daily_minutes": 60,
+ "phases": [
+  {
+   "id": "p1",
+   "title": "第 1 周 · 听与拆",
+   "goal": "听懂一首歌由什么组成，开始摸吉他，定下这首歌要写什么",
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-12-08",
+     "items": [
+      {
+       "id": "d01-1",
+       "kind": "读",
+       "title": "Writing the Lyrics 第 1 模块：视角与形式",
+       "minutes": 30,
+       "resource_id": "r-lyrics",
+       "done": true
+      },
+      {
+       "id": "d01-2",
+       "kind": "看",
+       "title": "JustinGuitar 第 1 课：调弦、握琴、不疼的按法、看和弦图",
+       "minutes": 30,
+       "resource_id": "r-jg",
+       "done": true
+      }
+     ]
+    },
+    {
+     "day": 2,
+     "date": "2026-12-09",
+     "items": [
+      {
+       "id": "d02-1",
+       "kind": "看",
+       "title": "选 3 首参考曲（美式木吉他 + 说唱），写下每首的段落和小节数",
+       "minutes": 40,
+       "resource_id": "r-ref",
+       "done": true
+      },
+      {
+       "id": "d02-2",
+       "kind": "练",
+       "title": "A、D 两个和弦",
+       "minutes": 20,
+       "resource_id": "r-jg",
+       "done": true
+      }
+     ]
+    },
+    {
+     "day": 3,
+     "date": "2026-12-10",
+     "items": [
+      {
+       "id": "d03-1",
+       "kind": "看",
+       "title": "Writing the Lyrics：行长、稳定与不稳定",
+       "minutes": 30,
+       "resource_id": "r-lyrics",
+       "done": true
+      },
+      {
+       "id": "d03-2",
+       "kind": "练",
+       "title": "E 和弦 + A-D-E 换和弦",
+       "minutes": 30,
+       "resource_id": "r-jg",
+       "done": true
+      }
+     ]
+    },
+    {
+     "day": 4,
+     "date": "2026-12-11",
+     "items": [
+      {
+       "id": "d04-1",
+       "kind": "看",
+       "title": "在 TheoryTab 查参考曲的和弦与级数",
+       "minutes": 30,
+       "resource_id": "r-hook",
+       "done": true
+      },
+      {
+       "id": "d04-2",
+       "kind": "练",
+       "title": "1 分钟换和弦计数",
+       "minutes": 20,
+       "resource_id": "r-jg",
+       "done": true
+      },
+      {
+       "id": "d04-3",
+       "kind": "写",
+       "title": "灵感清单：想写的故事、画面、一句英文",
+       "minutes": 10,
+       "done": false
+      }
+     ]
+    },
+    {
+     "day": 5,
+     "date": "2026-12-12",
+     "items": [
+      {
+       "id": "d05-1",
+       "kind": "读",
+       "title": "说唱歌曲结构：bar、16 小节主歌、8 小节副歌",
+       "minutes": 20,
+       "resource_id": "r-rapstruct"
+      },
+      {
+       "id": "d05-2",
+       "kind": "读",
+       "title": "14 种押韵格局",
+       "minutes": 20,
+       "resource_id": "r-rhyme"
+      },
+      {
+       "id": "d05-3",
+       "kind": "练",
+       "title": "和弦 + 跟节拍器扫弦",
+       "minutes": 20,
+       "resource_id": "r-jg"
+      }
+     ]
+    },
+    {
+     "day": 6,
+     "date": "2026-12-13",
+     "items": [
+      {
+       "id": "d06-1",
+       "kind": "看",
+       "title": "Writing the Lyrics：完全韵、近似韵、辅音韵",
+       "minutes": 30,
+       "resource_id": "r-lyrics"
+      },
+      {
+       "id": "d06-2",
+       "kind": "练",
+       "title": "下扫节奏型，跟节拍器 70–90 BPM",
+       "minutes": 30,
+       "resource_id": "r-jg"
+      }
+     ]
+    },
+    {
+     "day": 7,
+     "date": "2026-12-14",
+     "items": [
+      {
+       "id": "d07-1",
+       "kind": "写",
+       "title": "歌曲概念卡：一句话主题、标题、副歌 hook 句、BPM、3 首参考曲",
+       "minutes": 40
+      },
+      {
+       "id": "d07-2",
+       "kind": "练",
+       "title": "和弦复习",
+       "minutes": 20,
+       "resource_id": "r-jg"
+      }
+     ]
+    }
+   ],
+   "checkpoint": {
+    "id": "p1-cp",
+    "prompt": "能讲清 3 首参考曲的结构（各段多少小节）、BPM 和和弦级数；歌曲概念卡写好"
+   }
+  },
+  {
+   "id": "p2",
+   "title": "第 2 周 · 写",
+   "goal": "写出整首歌的词和旋律，用手机录一个粗糙但完整的 demo",
+   "days": [
+    {
+     "day": 8,
+     "date": "2026-12-15",
+     "items": [
+      {
+       "id": "d08-1",
+       "kind": "练",
+       "title": "在 Hookpad 搭 4 和弦循环（参考曲的或 I–V–vi–IV）",
+       "minutes": 30,
+       "resource_id": "r-hookpad"
+      },
+      {
+       "id": "d08-2",
+       "kind": "写",
+       "title": "对着循环哼副歌旋律，手机录 10 个版本",
+       "minutes": 30
+      }
+     ]
+    },
+    {
+     "day": 9,
+     "date": "2026-12-16",
+     "items": [
+      {
+       "id": "d09-1",
+       "kind": "写",
+       "title": "副歌歌词 v1：英文放在 hook，中文讲故事",
+       "minutes": 40,
+       "resource_id": "r-zhen"
+      },
+      {
+       "id": "d09-2",
+       "kind": "练",
+       "title": "弹整段副歌",
+       "minutes": 20,
+       "resource_id": "r-jg"
+      }
+     ]
+    },
+    {
+     "day": 10,
+     "date": "2026-12-17",
+     "items": [
+      {
+       "id": "d10-1",
+       "kind": "看",
+       "title": "Writing the Music：旋律与和弦怎么配（挑相关几讲）",
+       "minutes": 30,
+       "resource_id": "r-music"
+      },
+      {
+       "id": "d10-2",
+       "kind": "写",
+       "title": "主歌 1 歌词 + 旋律",
+       "minutes": 30
+      }
+     ]
+    },
+    {
+     "day": 11,
+     "date": "2026-12-18",
+     "items": [
+      {
+       "id": "d11-1",
+       "kind": "读",
+       "title": "Rap 写词指南：先写 16 小节",
+       "minutes": 20,
+       "resource_id": "r-raptips"
+      },
+      {
+       "id": "d11-2",
+       "kind": "写",
+       "title": "16 小节 rap 草稿，先用 AABB",
+       "minutes": 40
+      }
+     ]
+    },
+    {
+     "day": 12,
+     "date": "2026-12-19",
+     "items": [
+      {
+       "id": "d12-1",
+       "kind": "写",
+       "title": "rap 加内韵和多音节韵，用押韵 App 查中英韵脚",
+       "minutes": 40,
+       "resource_id": "r-yunlv"
+      },
+      {
+       "id": "d12-2",
+       "kind": "练",
+       "title": "跟节拍器念 rap，录下来听",
+       "minutes": 20
+      }
+     ]
+    },
+    {
+     "day": 13,
+     "date": "2026-12-20",
+     "items": [
+      {
+       "id": "d13-1",
+       "kind": "写",
+       "title": "主歌 2 或 bridge；逐句检查中文声调和旋律走向有没有「倒字」",
+       "minutes": 40
+      },
+      {
+       "id": "d13-2",
+       "kind": "练",
+       "title": "整首弹唱一遍",
+       "minutes": 20
+      }
+     ]
+    },
+    {
+     "day": 14,
+     "date": "2026-12-21",
+     "items": [
+      {
+       "id": "d14-1",
+       "kind": "练",
+       "title": "手机录完整 demo（吉他 + 唱 + rap）",
+       "minutes": 45
+      },
+      {
+       "id": "d14-2",
+       "kind": "写",
+       "title": "听回放，记下要改的地方",
+       "minutes": 15
+      }
+     ]
+    }
+   ],
+   "checkpoint": {
+    "id": "p2-cp",
+    "prompt": "手机录的完整 demo（吉他 + 唱 + rap）；歌词 v1 定稿"
+   }
+  },
+  {
+   "id": "p3",
+   "title": "第 3 周 · 录",
+   "goal": "在家把每一轨录好：吉他、主唱、rap、和声",
+   "days": [
+    {
+     "day": 15,
+     "date": "2026-12-22",
+     "items": [
+      {
+       "id": "d15-1",
+       "kind": "读",
+       "title": "家庭录音设备指南，定预算和购买清单",
+       "minutes": 30,
+       "resource_id": "r-gear"
+      },
+      {
+       "id": "d15-2",
+       "kind": "读",
+       "title": "不花钱的房间处理",
+       "minutes": 15,
+       "resource_id": "r-room"
+      },
+      {
+       "id": "d15-3",
+       "kind": "看",
+       "title": "BandLab 入门",
+       "minutes": 15,
+       "resource_id": "r-bandlab"
+      }
+     ]
+    },
+    {
+     "day": 16,
+     "date": "2026-12-23",
+     "items": [
+      {
+       "id": "d16-1",
+       "kind": "练",
+       "title": "在 BandLab 建工程：定 BPM、开节拍器、导入 demo",
+       "minutes": 30,
+       "resource_id": "r-bandlab"
+      },
+      {
+       "id": "d16-2",
+       "kind": "写",
+       "title": "编曲草图：吉他 + 简单鼓 + 低音，哪段加哪段减",
+       "minutes": 30
+      }
+     ]
+    },
+    {
+     "day": 17,
+     "date": "2026-12-24",
+     "items": [
+      {
+       "id": "d17-1",
+       "kind": "练",
+       "title": "挑 BandLab loops 做鼓；如果要用别人的 beat，先看授权",
+       "minutes": 30,
+       "resource_id": "r-beatlic"
+      },
+      {
+       "id": "d17-2",
+       "kind": "练",
+       "title": "吉他跟节拍器整首弹 3 遍",
+       "minutes": 30,
+       "resource_id": "r-jg"
+      }
+     ]
+    },
+    {
+     "day": 18,
+     "date": "2026-12-25",
+     "items": [
+      {
+       "id": "d18-1",
+       "kind": "练",
+       "title": "录吉他：多录几遍，选最好的",
+       "minutes": 60,
+       "resource_id": "r-bandlab"
+      }
+     ]
+    },
+    {
+     "day": 19,
+     "date": "2026-12-26",
+     "items": [
+      {
+       "id": "d19-1",
+       "kind": "练",
+       "title": "录主歌和副歌人声",
+       "minutes": 60,
+       "resource_id": "r-bandlab"
+      }
+     ]
+    },
+    {
+     "day": 20,
+     "date": "2026-12-27",
+     "items": [
+      {
+       "id": "d20-1",
+       "kind": "练",
+       "title": "录 rap 段，叠和声和 ad-lib",
+       "minutes": 60,
+       "resource_id": "r-bandlab"
+      }
+     ]
+    },
+    {
+     "day": 21,
+     "date": "2026-12-28",
+     "items": [
+      {
+       "id": "d21-1",
+       "kind": "练",
+       "title": "剪辑：选最佳 take、拼接、对齐节拍",
+       "minutes": 60,
+       "resource_id": "r-bandlab"
+      }
+     ]
+    }
+   ],
+   "checkpoint": {
+    "id": "p3-cp",
+    "prompt": "多轨录音完成，每个段落都有可用的 take"
+   }
+  },
+  {
+   "id": "p4",
+   "title": "第 4 周 · 混音、母带、发行",
+   "goal": "把多轨混成一首能听的歌，做母带，提交发行",
+   "days": [
+    {
+     "day": 22,
+     "date": "2026-12-29",
+     "items": [
+      {
+       "id": "d22-1",
+       "kind": "读",
+       "title": "混音四件套：EQ、压缩、混响、延迟",
+       "minutes": 20,
+       "resource_id": "r-mix4"
+      },
+      {
+       "id": "d22-2",
+       "kind": "练",
+       "title": "静态混音：只调音量和声像",
+       "minutes": 40,
+       "resource_id": "r-bandlab"
+      }
+     ]
+    },
+    {
+     "day": 23,
+     "date": "2026-12-30",
+     "items": [
+      {
+       "id": "d23-1",
+       "kind": "读",
+       "title": "人声混音 8 步",
+       "minutes": 20,
+       "resource_id": "r-vocalmix"
+      },
+      {
+       "id": "d23-2",
+       "kind": "练",
+       "title": "按顺序处理主唱和 rap 人声",
+       "minutes": 40,
+       "resource_id": "r-bandlab"
+      }
+     ]
+    },
+    {
+     "day": 24,
+     "date": "2026-12-31",
+     "items": [
+      {
+       "id": "d24-1",
+       "kind": "练",
+       "title": "混响和延迟做成 send；用耳机、手机外放、电脑音箱分别听",
+       "minutes": 60,
+       "resource_id": "r-mix4"
+      }
+     ]
+    },
+    {
+     "day": 25,
+     "date": "2027-01-01",
+     "items": [
+      {
+       "id": "d25-1",
+       "kind": "读",
+       "title": "Spotify 响度说明",
+       "minutes": 15,
+       "resource_id": "r-spotify"
+      },
+      {
+       "id": "d25-2",
+       "kind": "练",
+       "title": "BandLab Mastering，和参考曲对比音量与明亮度",
+       "minutes": 45,
+       "resource_id": "r-master"
+      }
+     ]
+    },
+    {
+     "day": 26,
+     "date": "2027-01-02",
+     "items": [
+      {
+       "id": "d26-1",
+       "kind": "写",
+       "title": "封面、歌名、艺名、词曲作者信息",
+       "minutes": 40
+      },
+      {
+       "id": "d26-2",
+       "kind": "读",
+       "title": "比较 DistroKid 和免费发行商（含中国平台）",
+       "minutes": 20,
+       "resource_id": "r-distro"
+      }
+     ]
+    },
+    {
+     "day": 27,
+     "date": "2027-01-03",
+     "items": [
+      {
+       "id": "d27-1",
+       "kind": "练",
+       "title": "注册发行商、上传、选发行日期、勾选平台",
+       "minutes": 60,
+       "resource_id": "r-distro"
+      }
+     ]
+    },
+    {
+     "day": 28,
+     "date": "2027-01-04",
+     "items": [
+      {
+       "id": "d28-1",
+       "kind": "写",
+       "title": "结业总结；发给 3 个朋友听，收反馈",
+       "minutes": 60
+      }
+     ]
+    }
+   ],
+   "checkpoint": {
+    "id": "p4-cp",
+    "prompt": "歌曲已在发行商提交，选好了发行日期"
+   }
+  }
+ ],
+ "resources": [
+  {
+   "id": "r-lyrics",
+   "title": "Songwriting: Writing the Lyrics（Pat Pattison）",
+   "source": "Berklee · Coursera",
+   "type": "课程",
+   "level": "入门",
+   "free": true,
+   "why": "写词最系统的入门：视角、行长、稳定 / 不稳定、各种押韵，正好对应你要写的副歌和主歌（Coursera 课程能否免费旁听以课程页为准）",
+   "url": "https://www.coursera.org/learn/songwriting-lyrics",
+   "state": "在看",
+   "minutes": 720,
+   "must": true
+  },
+  {
+   "id": "r-music",
+   "title": "Songwriting: Writing the Music（Scarlet Keys）",
+   "source": "Berklee · Coursera",
+   "type": "课程",
+   "level": "进阶",
+   "free": true,
+   "why": "讲旋律和和弦怎么配，第 2 周写副歌旋律时挑相关几讲看（Coursera 课程能否免费旁听以课程页为准）",
+   "url": "https://www.coursera.org/learn/songwriting-writing-the-music",
+   "state": "未开始",
+   "minutes": 720
+  },
+  {
+   "id": "r-spec",
+   "title": "Songwriting: Writing, Arranging, and Producing Music 专项课",
+   "source": "Berklee · Coursera",
+   "type": "课程",
+   "level": "进阶",
+   "free": true,
+   "why": "上面两门课所在的 4 门系列，后两门讲编曲和用 DAW 做 demo，学完这一首再接着上（Coursera 课程能否免费旁听以课程页为准）",
+   "url": "https://www.coursera.org/specializations/songwriting",
+   "state": "未开始"
+  },
+  {
+   "id": "r-jg",
+   "title": "JustinGuitar Beginner Course · Grade 1",
+   "source": "JustinGuitar",
+   "type": "课程",
+   "level": "入门",
+   "free": true,
+   "why": "免费、口碑最好的零基础吉他课；第 1 级就够你弹一首 3–4 个和弦的民谣",
+   "url": "https://justinguitar.com/begin",
+   "state": "在看",
+   "minutes": 925,
+   "must": true
+  },
+  {
+   "id": "r-hookpad",
+   "title": "Hookpad（免费版）",
+   "source": "Hooktheory",
+   "type": "工具 / 数据集",
+   "level": "入门",
+   "free": true,
+   "why": "不会乐理也能搭和弦进行、哼旋律、试听，适合先在电脑上把副歌搭出来",
+   "url": "https://www.hooktheory.com/Hookpad",
+   "state": "未开始",
+   "must": true
+  },
+  {
+   "id": "r-hook",
+   "title": "Hooktheory 免费资源：TheoryTab 曲库与调性速查表",
+   "source": "Hooktheory",
+   "type": "工具 / 数据集",
+   "level": "入门",
+   "free": true,
+   "why": "查参考曲的和弦与旋律分析，拆歌时用",
+   "url": "https://www.hooktheory.com/blog/free-hooktheory-resources/",
+   "state": "在看"
+  },
+  {
+   "id": "r-ref",
+   "title": "3 首经典 acoustic rap（OutKast、Nelly 等）",
+   "source": "American Songwriter",
+   "type": "博客 / 教程",
+   "level": "入门",
+   "free": true,
+   "why": "「木吉他 + 说唱」在美式嘻哈里早有先例，拿来做参考曲的起点",
+   "url": "https://americansongwriter.com/3-classic-acoustic-rap-songs-that-stand-the-test-of-time",
+   "state": "看完",
+   "minutes": 20,
+   "must": true
+  },
+  {
+   "id": "r-ref2",
+   "title": "Hip-Hop's Secret Weapon in 2018: Acoustic Guitar",
+   "source": "Rolling Stone",
+   "type": "博客 / 教程",
+   "level": "入门",
+   "free": true,
+   "why": "讲木吉他为什么适合旋律型说唱，帮你理解要的那种质感",
+   "url": "https://www.rollingstone.com/music/music-features/hip-hop-had-a-surprising-secret-weapon-in-2018-acoustic-guitar-769221/",
+   "state": "未开始",
+   "minutes": 15
+  },
+  {
+   "id": "r-rapstruct",
+   "title": "说唱歌曲结构：完整指南（中文）",
+   "source": "eMastered",
+   "type": "博客 / 教程",
+   "level": "入门",
+   "free": true,
+   "why": "讲清 bar、16 小节主歌、8 小节副歌这些基本单位",
+   "url": "https://emastered.com/zh/blog/rap-song-structure",
+   "state": "未开始",
+   "minutes": 20,
+   "must": true
+  },
+  {
+   "id": "r-rhyme",
+   "title": "每个说唱歌手都应掌握的 14 种韵律模式（中文）",
+   "source": "eMastered",
+   "type": "博客 / 教程",
+   "level": "入门",
+   "free": true,
+   "why": "AABB、ABAB、XAXA 等押韵格局，写 rap 段时对照用",
+   "url": "https://emastered.com/zh/blog/rap-rhyme-schemes",
+   "state": "未开始",
+   "minutes": 20
+  },
+  {
+   "id": "r-raptips",
+   "title": "How to Write Rap Lyrics",
+   "source": "Rhymebook",
+   "type": "博客 / 教程",
+   "level": "入门",
+   "free": true,
+   "why": "从写第一段 16 小节主歌讲起，强调跟着 beat 反复念、录、改",
+   "url": "https://rhymebook.com/guides/how-to-write-rap-lyrics",
+   "state": "未开始",
+   "minutes": 20,
+   "must": true
+  },
+  {
+   "id": "r-flocab",
+   "title": "Advice from rappers on writing rhymes",
+   "source": "Flocabulary",
+   "type": "博客 / 教程",
+   "level": "进阶",
+   "free": true,
+   "why": "讲押韵放在小节里哪个拍上，进阶到内韵时看",
+   "url": "https://blog.flocabulary.com/the-art-of-rhyme-writing/",
+   "state": "未开始",
+   "minutes": 15
+  },
+  {
+   "id": "r-zhen",
+   "title": "写歌词：唱腔、文字密度与夹用外语",
+   "source": "The News Lens 关键评论网",
+   "type": "博客 / 教程",
+   "level": "入门",
+   "free": true,
+   "why": "讲在一种语言里夹另一种语言的两个目的（对话感、抓耳），以及外语句子要简单，直接对应你的中英混写法",
+   "url": "https://www.thenewslens.com/article/135512",
+   "state": "未开始",
+   "minutes": 15,
+   "must": true
+  },
+  {
+   "id": "r-yunlv",
+   "title": "韵律 · 说唱押韵作词录音助手",
+   "source": "App Store",
+   "type": "工具 / 数据集",
+   "level": "入门",
+   "free": true,
+   "why": "中文、英文都能查韵脚，能按声调和押几个字筛选，写中英混 rap 时省很多时间（仅 iPhone）",
+   "url": "https://apps.apple.com/cn/app/id1512342817",
+   "state": "未开始"
+  },
+  {
+   "id": "r-bandlab",
+   "title": "BandLab（免费 DAW）",
+   "source": "BandLab",
+   "type": "工具 / 数据集",
+   "level": "入门",
+   "free": true,
+   "why": "免费、浏览器或手机就能多轨录音，自带免费 loops 和母带处理，零基础从这里起步",
+   "url": "https://www.bandlab.com",
+   "state": "未开始",
+   "must": true
+  },
+  {
+   "id": "r-master",
+   "title": "BandLab Mastering",
+   "source": "BandLab",
+   "type": "工具 / 数据集",
+   "level": "入门",
+   "free": true,
+   "why": "免费在线母带处理，混好之后一键出可发行的音量",
+   "url": "https://www.bandlab.com/mastering",
+   "state": "未开始"
+  },
+  {
+   "id": "r-gear",
+   "title": "$200 家庭录音挑战",
+   "source": "TechRadar",
+   "type": "博客 / 教程",
+   "level": "入门",
+   "free": true,
+   "why": "一套约 200 美元的入门配置（声卡 + 话筒 + 耳机）和升级选项，买设备前先看",
+   "url": "https://www.techradar.com/tech/the-usd200-home-studio-challenge-can-i-create-a-cheap-recording-setup-for-music-and-podcasting",
+   "state": "未开始",
+   "minutes": 15
+  },
+  {
+   "id": "r-room",
+   "title": "How to home studio recording on a budget",
+   "source": "SoundGuys",
+   "type": "博客 / 教程",
+   "level": "入门",
+   "free": true,
+   "why": "不花钱的房间处理：毯子、床垫靠墙，减少回声比买贵话筒更有用",
+   "url": "https://soundguys.com/how-to-home-studio-recording-budget-38104/",
+   "state": "未开始",
+   "minutes": 15
+  },
+  {
+   "id": "r-beatlic",
+   "title": "Beat Licensing 101",
+   "source": "TuneCore",
+   "type": "博客 / 教程",
+   "level": "入门",
+   "free": true,
+   "why": "如果 rap 段想用别人的 beat，先搞懂非独家 / 独家授权，否则发不了",
+   "url": "https://www.tunecore.com/guides/beat-licensing-101",
+   "state": "未开始",
+   "minutes": 15
+  },
+  {
+   "id": "r-mix4",
+   "title": "How to Mix Music：只需要 4 个效果器",
+   "source": "Careers in Music",
+   "type": "博客 / 教程",
+   "level": "入门",
+   "free": true,
+   "why": "EQ、压缩、混响、延迟四件套 + 先做静态混音的流程，第一次混音照这个来",
+   "url": "https://careersinmusic.com/how-to-mix-music",
+   "state": "未开始",
+   "minutes": 20,
+   "must": true
+  },
+  {
+   "id": "r-vocalmix",
+   "title": "How to Mix Vocals in 8 Steps",
+   "source": "Ditto Music",
+   "type": "博客 / 教程",
+   "level": "入门",
+   "free": true,
+   "why": "人声处理按固定顺序：去噪、音量、减法 EQ、齿音、压缩、加法 EQ、混响延迟",
+   "url": "https://dittomusic.com/en/blog/how-to-mix-vocals-professionally-in-8-steps",
+   "state": "未开始",
+   "minutes": 20
+  },
+  {
+   "id": "r-spotify",
+   "title": "Loudness normalization on Spotify",
+   "source": "Spotify for Artists",
+   "type": "博客 / 教程",
+   "level": "进阶",
+   "free": true,
+   "why": "母带的目标响度和峰值以平台官方说明为准",
+   "url": "https://support.spotify.com/artists/article/loudness-normalization/",
+   "state": "未开始",
+   "minutes": 10,
+   "must": true
+  },
+  {
+   "id": "r-distro",
+   "title": "DistroKid 价格",
+   "source": "DistroKid",
+   "type": "工具 / 数据集",
+   "level": "入门",
+   "free": false,
+   "why": "最常用的独立发行商之一，年费制、无限上传，可发到 Spotify / Apple Music 和中国平台",
+   "url": "https://distrokid.com/pricing/",
+   "state": "未开始"
+  },
+  {
+   "id": "r-routenote",
+   "title": "What is NetEase Cloud Music（RouteNote）",
+   "source": "RouteNote",
+   "type": "博客 / 教程",
+   "level": "入门",
+   "free": true,
+   "why": "免费发行的另一条路，讲怎么勾选网易云、腾讯等中国平台",
+   "url": "https://routenote.com/blog/what-is-netease-cloud-music/",
+   "state": "未开始",
+   "minutes": 10
+  }
+ ],
+ "courses": [
+  {
+   "id": "c-lyrics",
+   "title": "Songwriting: Writing the Lyrics",
+   "provider": "Berklee · Coursera",
+   "url": "https://www.coursera.org/learn/songwriting-lyrics",
+   "lessons": [
+    {
+     "id": "c-lyrics-1",
+     "title": "模块 1",
+     "done": true
+    },
+    {
+     "id": "c-lyrics-2",
+     "title": "模块 2"
+    },
+    {
+     "id": "c-lyrics-3",
+     "title": "模块 3"
+    },
+    {
+     "id": "c-lyrics-4",
+     "title": "模块 4"
+    }
+   ]
+  },
+  {
+   "id": "c-jg",
+   "title": "JustinGuitar Beginner Course · Grade 1",
+   "provider": "JustinGuitar",
+   "url": "https://justinguitar.com/begin",
+   "lessons": [
+    {
+     "id": "c-jg-1",
+     "title": "第 1 课 · 调弦、握琴、看和弦图",
+     "done": true
+    },
+    {
+     "id": "c-jg-2",
+     "title": "第 2 课 · E 和弦、A-D-E 换和弦"
+    },
+    {
+     "id": "c-jg-3",
+     "title": "第 3 课 · 小调和弦"
+    },
+    {
+     "id": "c-jg-4",
+     "title": "之后各课 · 节奏与更多和弦"
+    }
+   ]
+  }
+ ],
+ "log": [
+  {
+   "date": "2026-12-11",
+   "day": 4,
+   "minutes": 40,
+   "did": "在 TheoryTab 查到两首参考曲的和弦，都是 4 个和弦循环",
+   "stuck": "第三首查不到分析，不知道怎么自己扒",
+   "next": "读说唱结构，先搞懂 16 小节",
+   "items": [
+    "d04-1",
+    "d04-2"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "day": 2,
+   "minutes": 70,
+   "did": "选了 3 首参考曲，写下每首的段落；A 和 D 能按响了",
+   "next": "写词课看行长和稳定性，练 E 和弦",
+   "items": [
+    "d02-1",
+    "d02-2"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "day": 1,
+   "minutes": 55,
+   "did": "看完写词课模块 1；第一次调弦，手指有点疼",
+   "stuck": "和弦图上的数字是指法还是品格？",
+   "next": "选 3 首参考曲",
+   "items": [
+    "d01-1",
+    "d01-2"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "id": "song-form",
+   "name": "歌曲结构",
+   "gist": "主歌、预副歌、副歌、桥段怎么排；副歌是全曲重复最多、最抓耳的部分",
+   "level": "了解",
+   "resource_ids": [
+    "r-lyrics",
+    "r-rapstruct"
+   ]
+  },
+  {
+   "id": "hook",
+   "name": "Hook",
+   "gist": "一句让人记住的句子或旋律，通常就是副歌的第一句或最后一句",
+   "level": "了解",
+   "resource_ids": [
+    "r-lyrics"
+   ]
+  },
+  {
+   "id": "bar-bpm",
+   "name": "小节与 BPM",
+   "gist": "4/4 拍里一小节 4 拍；BPM 决定快慢，rap 段按小节数写",
+   "level": "没听过",
+   "resource_ids": [
+    "r-rapstruct"
+   ]
+  },
+  {
+   "id": "chords",
+   "name": "和弦级数",
+   "gist": "用 I、IV、V、vi 表示和弦在调里的位置，换调时进行不变",
+   "level": "了解",
+   "resource_ids": [
+    "r-hook",
+    "r-hookpad"
+   ]
+  },
+  {
+   "id": "capo",
+   "name": "变调夹",
+   "gist": "夹在品格上，用同样的按法升调，配合自己的音域",
+   "level": "了解",
+   "resource_ids": [
+    "r-jg"
+   ]
+  },
+  {
+   "id": "stability",
+   "name": "稳定与不稳定",
+   "gist": "行长、行数、押韵会让一段听起来「落地」或「悬着」，用来控制情绪",
+   "level": "没听过",
+   "resource_ids": [
+    "r-lyrics"
+   ]
+  },
+  {
+   "id": "rhyme-types",
+   "name": "押韵类型",
+   "gist": "完全韵、近似韵、内韵、多音节韵；中英混时可以用元音相近来押",
+   "level": "没听过",
+   "resource_ids": [
+    "r-rhyme",
+    "r-flocab",
+    "r-yunlv"
+   ]
+  },
+  {
+   "id": "flow",
+   "name": "Flow",
+   "gist": "rap 的节奏型：字落在哪些拍上、哪里停顿换气",
+   "level": "没听过",
+   "resource_ids": [
+    "r-raptips"
+   ]
+  },
+  {
+   "id": "prosody",
+   "name": "词曲咬合",
+   "gist": "歌词的重音、中文声调要和旋律起伏对得上，否则会「倒字」",
+   "level": "没听过",
+   "resource_ids": [
+    "r-lyrics",
+    "r-zhen"
+   ]
+  },
+  {
+   "id": "daw",
+   "name": "DAW 与多轨",
+   "gist": "在软件里每个乐器、每段人声各占一轨，可以分别录、分别调",
+   "level": "没听过",
+   "resource_ids": [
+    "r-bandlab"
+   ]
+  },
+  {
+   "id": "eq-comp",
+   "name": "EQ 与压缩",
+   "gist": "EQ 调频率，压缩把音量起伏压平，人声清楚地浮在伴奏上",
+   "level": "没听过",
+   "resource_ids": [
+    "r-mix4",
+    "r-vocalmix"
+   ]
+  },
+  {
+   "id": "space",
+   "name": "混响与延迟",
+   "gist": "给声音空间感，通常做成 send 共用",
+   "level": "没听过",
+   "resource_ids": [
+    "r-mix4"
+   ]
+  },
+  {
+   "id": "loudness",
+   "name": "LUFS 与真峰值",
+   "gist": "衡量整首歌的响度；按平台建议做母带，避免被压低或失真",
+   "level": "没听过",
+   "resource_ids": [
+    "r-spotify",
+    "r-master"
+   ]
+  },
+  {
+   "id": "distro",
+   "name": "发行商",
+   "gist": "把歌送到 Spotify、Apple Music、网易云、QQ 音乐等平台的中间方",
+   "level": "没听过",
+   "resource_ids": [
+    "r-distro",
+    "r-routenote"
+   ]
+  },
+  {
+   "id": "beat-license",
+   "name": "Beat 授权",
+   "gist": "用别人的伴奏要买授权，非独家授权有使用期限和数量上限",
+   "level": "没听过",
+   "resource_ids": [
+    "r-beatlic"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "q": "中文声调和旋律冲突（倒字）时，是改词还是改旋律？",
+   "asked": "2026-12-08",
+   "status": "待解决"
+  },
+  {
+   "id": "q2",
+   "q": "rap 段用纯吉他，还是加 beat？加的话自己用 loops 做还是买授权？",
+   "asked": "2026-12-08",
+   "status": "待解决"
+  },
+  {
+   "id": "q3",
+   "q": "用本名还是艺名发行？词曲作者署名怎么写？",
+   "asked": "2026-12-08",
+   "status": "待解决"
+  },
+  {
+   "id": "q4",
+   "q": "发行商选年费制的还是免费但抽成的？",
+   "asked": "2026-12-08",
+   "status": "待解决"
+  }
+ ],
+ "wrapup": null,
+ "today": "2026-12-12",
+ "artifacts": [
+  {
+   "id": "a-ref",
+   "title": "参考曲拆解",
+   "kind": "文本",
+   "phase_id": "p1",
+   "status": "完成",
+   "content": "（示例）参考曲 A：主歌 16 小节 → 副歌 8 小节 → 说唱 16 小节 → 副歌，约 88 BPM，I–V–vi–IV\n参考曲 B：……\n参考曲 C：……"
+  },
+  {
+   "id": "a-concept",
+   "title": "歌曲概念卡",
+   "kind": "文本",
+   "phase_id": "p1",
+   "status": "进行中",
+   "content": "主题：\n标题：\n副歌 hook：\nBPM：\n参考曲："
+  },
+  {
+   "id": "a-lyrics",
+   "title": "歌词",
+   "kind": "文本",
+   "phase_id": "p2",
+   "status": "未开始",
+   "versions": []
+  },
+  {
+   "id": "a-demo",
+   "title": "手机 demo",
+   "kind": "音频",
+   "phase_id": "p2",
+   "status": "未开始",
+   "url": null
+  },
+  {
+   "id": "a-session",
+   "title": "BandLab 多轨工程",
+   "kind": "链接",
+   "phase_id": "p3",
+   "status": "未开始",
+   "url": null
+  },
+  {
+   "id": "a-master",
+   "title": "母带成品",
+   "kind": "音频",
+   "phase_id": "p4",
+   "status": "未开始",
+   "url": null
+  },
+  {
+   "id": "a-cover",
+   "title": "封面",
+   "kind": "图片",
+   "phase_id": "p4",
+   "status": "未开始",
+   "url": null
+  },
+  {
+   "id": "a-release",
+   "title": "发行链接",
+   "kind": "链接",
+   "phase_id": "p4",
+   "status": "未开始",
+   "url": null
+  }
+ ]
+}
